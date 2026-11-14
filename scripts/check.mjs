@@ -23,6 +23,7 @@ const required = [
   "dist/apps/arcula/index.html",
   "dist/apps/sudopalace/index.html",
   "dist/apps/ashenhunters/index.html",
+  "dist/apps/finnest/index.html",
   "dist/about/index.html",
   "dist/sitemap.xml",
   "dist/rss.xml",
@@ -64,6 +65,9 @@ const requiredProductDocuments = [
   "ashenhunters-privacy-policy",
   "ashenhunters-terms-of-use",
   "ashenhunters-technical-support",
+  "finnest-privacy-policy",
+  "finnest-terms-of-use",
+  "finnest-technical-support",
 ];
 for (const routeName of requiredProductDocuments) {
   if (!postDirs.some((entry) => entry.isDirectory() && entry.name === routeName)) {

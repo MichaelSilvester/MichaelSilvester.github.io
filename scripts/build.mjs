@@ -480,6 +480,10 @@ function visual(app, compact = false) {
       '<strong>' + renderAppName(app, true) + '</strong>' +
       bi("离线单人生存动作游戏", "Offline single-player survival", "span") + '</div>';
   }
+  if (app.slug === "finnest") {
+    return '<div class="product-visual finnest-visual' + compactClass + '" aria-hidden="true">' +
+      '<img src="' + app.icon + '" alt="" loading="lazy"></div>';
+  }
   // Remaining Mac apps share desktop chrome with their own product name.
   return (
     '<div class="product-visual magicdesk-visual' + compactClass + '" aria-hidden="true">' +

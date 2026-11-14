@@ -216,6 +216,38 @@ export const apps = [
     ],
   },
   {
+    slug: "finnest",
+    name: "FinNest",
+    detailNameZh: "栖境",
+    monogram: "F",
+    icon: "/assets/icons/finnest.png",
+    platform: "iPhone · iPad",
+    status: { zh: "准备上架", en: "Preparing for release" },
+    kind: { zh: "动态鱼缸小组件", en: "Animated aquarium widget" },
+    tagline: {
+      zh: "把自己布置的鱼缸放到主屏幕。",
+      en: "Build an aquarium for your Home Screen.",
+    },
+    description: {
+      zh: "用水草、沉木和礁石搭出水下景色，挑选你喜欢的鱼儿，把小、中、大三种尺寸的鱼缸放到 iPhone 或 iPad 的主屏幕。",
+      en: "Arrange aquatic plants, driftwood, and reefs, choose your fish, and place a small, medium, or large aquarium on your iPhone or iPad Home Screen.",
+    },
+    story: {
+      zh: "从一套造景样式开始，换背景、调整装饰，给鱼儿取名并决定大小。三个尺寸分别保存，点主屏幕小组件就能回到相应的鱼缸。会员可在鱼缸里显示时间、日期或当地天气。",
+      en: "Start with a preset, change the background, move props, and name and resize your fish. Layouts are saved separately for each size. Tap the widget to reopen the matching layout. Memberships can display the time, date, or local weather in the aquarium.",
+    },
+    accent: "blue",
+    version: "1.0.0",
+    system: "iOS / iPadOS 17.6+",
+    download: "#download-coming-soon",
+    features: [
+      { zh: "小、中、大三种主屏幕小组件", en: "Small, medium, and large Home Screen widgets" },
+      { zh: "自选水草、沉木、礁石与背景", en: "Custom plants, driftwood, rocks, and backgrounds" },
+      { zh: "为巡游的鱼儿取名并调整大小", en: "Name and resize your swimming fish" },
+      { zh: "自动保存，各尺寸独立撤销和重做", en: "Autosave with undo and redo for each size" },
+    ],
+  },
+  {
     slug: "ashenhunters",
     name: "Ashen Hunters",
     detailNameZh: "烬夜猎人",

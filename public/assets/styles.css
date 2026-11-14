@@ -3053,3 +3053,16 @@ html[data-lang="zh"] .app-hero h1 .app-name-localized.lang-zh {
 .ashenhunters-visual > img { width: 38%; max-height: 56%; object-fit: contain; border-radius: 20%; }
 .ashenhunters-visual > strong { max-width: 100%; font-size: clamp(16px, 2vw, 28px); line-height: 1.2; overflow-wrap: anywhere; color: #f0e0bd; }
 .ashenhunters-visual > .lang-copy { font-size: clamp(10px, 1.1vw, 14px); color: #d6c7ae; }
+
+.finnest-visual {
+  display: grid;
+  place-items: center;
+  background: radial-gradient(ellipse at 50% 15%, #426d71, #142d3b 80%);
+}
+
+.finnest-visual > img {
+  width: 42%;
+  height: auto;
+  border-radius: 22%;
+  box-shadow: 0 14px 32px #0b1c2a80;
+}
