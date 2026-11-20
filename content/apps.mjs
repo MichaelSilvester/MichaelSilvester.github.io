@@ -1,5 +1,5 @@
-// Production builds replace this shared fallback with each App's current
-// App Store version whenever public Apple metadata is available.
+// Production builds use the App Store version and storefront when Lookup succeeds.
+// A configured storefront is the fallback for an already verified listing.
 const appStoreVersionFallback = "1.0.0";
 
 export const apps = [
@@ -28,8 +28,7 @@ export const apps = [
     system: "iOS / iPadOS 18+",
     appStore: {
       id: "6799107071",
-      url: "https://apps.apple.com/app/id6799107071",
-      label: { zh: "前往 App Store", en: "View on the App Store" },
+      storefront: "cn",
     },
     features: [
       { zh: "多格式播放、字幕与画中画", en: "Multi-format playback, subtitles, and Picture in Picture" },
@@ -67,8 +66,7 @@ export const apps = [
     system: "macOS 14+",
     appStore: {
       id: "6799659224",
-      url: "https://apps.apple.com/app/id6799659224",
-      label: { zh: "前往 App Store", en: "View on the App Store" },
+      storefront: "cn",
     },
     features: [
       { zh: "图片、GIF、视频与网页壁纸", en: "Image, GIF, video, and webpage wallpapers" },
@@ -102,8 +100,7 @@ export const apps = [
     system: "macOS 15+",
     appStore: {
       id: "6800329040",
-      url: "https://apps.apple.com/app/id6800329040",
-      label: { zh: "前往 App Store", en: "View on the App Store" },
+      storefront: "cn",
     },
     features: [
       { zh: "文件夹缩略图批量浏览", en: "Batch browsing with folder thumbnails" },
@@ -137,8 +134,7 @@ export const apps = [
     system: "iOS / iPadOS 17+",
     appStore: {
       id: "6807040807",
-      url: "https://apps.apple.com/app/id6807040807",
-      label: { zh: "前往 App Store", en: "View on the App Store" },
+      storefront: "cn",
     },
     features: [
       { zh: "沉浸式、实时预览、纯预览与源码模式", en: "Immersive, live preview, preview-only, and source modes" },
@@ -173,8 +169,6 @@ export const apps = [
     accent: "blue",
     version: appStoreVersionFallback,
     system: "iOS / iPadOS 18+",
-    // 尚未提供商店 ID；保留本站占位入口，避免生成无效的商店链接。
-    download: "#download-coming-soon",
     features: [
       { zh: "照片、视频、实况照片与 GIF 本地加密", en: "Local encryption for photos, videos, Live Photos, and GIFs" },
       { zh: "文件夹整理与浏览器导入", en: "Folder organization and Browser Import" },
@@ -206,8 +200,10 @@ export const apps = [
     accent: "lavender",
     version: appStoreVersionFallback,
     system: "iOS / iPadOS 17+",
-    // 尚未提供商店 ID；使用站内占位入口，获得有效地址后再配置 appStore。
-    download: "#download-coming-soon",
+    appStore: {
+      id: "6819543207",
+      storefront: "cn",
+    },
     features: [
       { zh: "500 个关卡与五大难度", en: "500 levels across five difficulties" },
       { zh: "每日挑战与三星目标", en: "Daily Challenge and three-star goals" },
@@ -222,7 +218,6 @@ export const apps = [
     monogram: "F",
     icon: "/assets/icons/finnest.png",
     platform: "iPhone · iPad",
-    status: { zh: "准备上架", en: "Preparing for release" },
     kind: { zh: "动态鱼缸小组件", en: "Animated aquarium widget" },
     tagline: {
       zh: "把自己布置的鱼缸放到主屏幕。",
@@ -237,9 +232,12 @@ export const apps = [
       en: "Start with a preset, change the background, move props, and name and resize your fish. Layouts are saved separately for each size. Tap the widget to reopen the matching layout. Memberships can display the time, date, or local weather in the aquarium.",
     },
     accent: "blue",
-    version: "1.0.0",
+    version: appStoreVersionFallback,
     system: "iOS / iPadOS 17.6+",
-    download: "#download-coming-soon",
+    appStore: {
+      id: "6834860054",
+      storefront: "cn",
+    },
     features: [
       { zh: "小、中、大三种主屏幕小组件", en: "Small, medium, and large Home Screen widgets" },
       { zh: "自选水草、沉木、礁石与背景", en: "Custom plants, driftwood, rocks, and backgrounds" },
@@ -254,7 +252,6 @@ export const apps = [
     monogram: "A",
     icon: "/assets/icons/ashenhunters.png",
     platform: "iPhone · iPad",
-    status: { zh: "准备上架", en: "Preparing for release" },
     kind: { zh: "肉鸽生存动作游戏", en: "Roguelite survival action" },
     tagline: {
       zh: "肉鸽割草生存，武器组合进化",
@@ -271,8 +268,6 @@ export const apps = [
     accent: "orange",
     version: "1.0.0",
     system: "iOS / iPadOS 17+",
-    // 首版尚无公开商店 ID，使用现有待开放入口。
-    download: "#download-coming-soon",
     features: [
       { zh: "六张免费地图，按通关顺序深入", en: "Six free maps with sequential progression" },
       { zh: "六名角色与各自主动技能", en: "Six characters with distinct active skills" },

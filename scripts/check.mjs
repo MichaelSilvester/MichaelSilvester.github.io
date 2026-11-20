@@ -1,5 +1,6 @@
 import { readFile, readdir } from "node:fs/promises";
 import { extname, join } from "node:path";
+import { apps } from "../content/apps.mjs";
 import { versionFromLookupPayload } from "./app-store-metadata.mjs";
 
 const root = process.cwd();
@@ -8,6 +9,7 @@ const root = process.cwd();
 // silently replace the configured fallback version during deployment.
 if (versionFromLookupPayload({ results: [{ trackId: 6799659224, version: "1.2.3" }] }, "6799659224") !== "1.2.3" ||
     versionFromLookupPayload({ results: [{ trackId: 6799659224, version: "<b>1.2</b>" }] }, "6799659224") !== null ||
+    versionFromLookupPayload({ results: [{ trackId: 6799659224, version: 123 }] }, "6799659224") !== null ||
     versionFromLookupPayload({ results: [{ trackId: 1, version: "9.9" }] }, "6799659224") !== null) {
   throw new Error("App Store version metadata validation is incorrect");
 }
@@ -219,26 +221,27 @@ for (const name of ["PrimePlayer", "MagicDesk", "Picturium", "Diple", "Arcula", 
   if (!homepage.includes(name)) throw new Error("Homepage is missing " + name);
 }
 
-// Product-store links are release-critical: validate the configured ID, the
-// Chinese storefront variant, and safe external-link attributes together.
-for (const product of [
-  { slug: "primeplayer", name: "PrimePlayer", id: "6799107071" },
-  { slug: "magicdesk", name: "MagicDesk", id: "6799659224" },
-  { slug: "picturium", name: "Picturium", id: "6800329040" },
-  { slug: "diple", name: "Diple", id: "6807040807" },
-]) {
-  const page = await readFile(join(root, "dist", "apps", product.slug, "index.html"), "utf8");
-  const storeUrl = "https://apps.apple.com/app/id" + product.id;
-  const zhStoreUrl = "https://apps.apple.com/cn/app/id" + product.id;
-  if (!page.includes('href="' + storeUrl + '"') ||
-      !page.includes('href="' + zhStoreUrl + '"') ||
-      !page.includes('target="_blank" rel="noopener noreferrer" aria-label="' + product.name + ' App Store"')) {
-    throw new Error(product.name + " page is missing its safe localized App Store links");
-  }
-  for (const label of ["前往 App Store", "View on the App Store"]) {
-    if (!page.includes(label)) {
-      throw new Error(product.name + " App Store link is missing label: " + label);
+// Check both languages and allow either storefront selected at build time.
+for (const app of apps) {
+  const page = await readFile(join(root, "dist", "apps", app.slug, "index.html"), "utf8");
+  const actions = page.match(/<div class="app-hero-actions"[^>]*>.*?<\/div>/)?.[0] ?? "";
+  if (actions.includes('href="#download-coming-soon"')) {
+    if (app.appStore?.storefront || !actions.includes('id="download-coming-soon"') ||
+        !actions.includes("下载即将开放") || !actions.includes("Download coming soon")) {
+      throw new Error(app.name + " has an incorrect download placeholder");
     }
+    continue;
+  }
+
+  const id = app.appStore?.id;
+  const hasStoreLink = (url, label) => actions.includes('href="' + url +
+    '" target="_blank" rel="noopener noreferrer" aria-label="' + app.name + ' App Store">' + label + " ↗</a>");
+  const chinaLinks = hasStoreLink("https://apps.apple.com/cn/app/id" + id, "前往 App Store") &&
+    hasStoreLink("https://apps.apple.com/app/id" + id, "View on the App Store");
+  const usStoreUrl = "https://apps.apple.com/us/app/id" + id;
+  const usLinks = hasStoreLink(usStoreUrl, "前往 App Store") && hasStoreLink(usStoreUrl, "View on the App Store");
+  if (!id || !(chinaLinks || usLinks) || actions.includes("准备上架") || actions.includes("Preparing for release")) {
+    throw new Error(app.name + " has incorrect App Store links or release status");
   }
 }
 

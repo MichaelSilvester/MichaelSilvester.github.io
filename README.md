@@ -44,7 +44,7 @@ npm run check
 ## 发布前需要确认
 
 - `content/site.mjs`：确认个人简介、支持邮箱与 GitHub 链接。
-- `content/apps.mjs`：PrimePlayer、MagicDesk、Picturium 与 Diple 均已配置 App Store 地址；Arcula、SudoPalace、栖境与烬夜猎人暂使用“下载即将开放”入口，获得商店地址后再配置 `appStore`；其中的版本号是 Apple 元数据不可用时的构建兜底值。
+- 在 `content/apps.mjs` 中填写 `appStore.id`，部署时即可查询该 App。已核实上架的 App 可填写 `appStore.storefront`（`cn` 或 `us`），供离线构建或查询失败时生成下载入口。
 - `content/posts/primeplayer-terms-of-use.md` 与 `content/posts/primeplayer-privacy-policy.md`：发布前确认生效日期，并按实际发布地区完成必要的法律审阅。
 - `public/og.png`：如需自定义社交平台分享封面，可替换此图片。
 
@@ -52,4 +52,4 @@ npm run check
 
 首次发布需要在 GitHub 仓库的 **Settings → Pages → Build and deployment** 中，将 Source 选择为 **GitHub Actions**。之后推送到 `main` 分支即可自动发布。
 
-部署构建会通过 Apple 官方 Lookup API 读取 App Store 当前版本；工作流也会每天定时重新部署，因此商店版本更新后不需要手动修改网站。若 App 尚未公开、Apple 接口超时或返回异常，构建会继续使用 `content/apps.mjs` 中的兜底版本，不会中断发布。本地构建默认不联网；如需手动验证同步，可运行 `FETCH_APP_STORE_METADATA=1 npm run build`。
+部署构建会通过 Apple Lookup 查询已配置的 App Store ID。查询到有效版本时，同步更新版本号和下载入口，优先使用中国区，回退到美国区。工作流每天定时重新部署。未查到有效版本时，构建使用配置中的兜底版本和商店地区。没有可用商店地区的 App 显示「下载即将开放」。本地构建默认离线，可运行 `FETCH_APP_STORE_METADATA=1 npm run build` 验证联网同步。

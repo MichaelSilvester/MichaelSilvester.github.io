@@ -4,7 +4,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { site } from "../content/site.mjs";
 import { apps } from "../content/apps.mjs";
-import { synchronizeAppStoreVersions } from "./app-store-metadata.mjs";
+import { synchronizeAppStoreMetadata } from "./app-store-metadata.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const output = join(root, "dist");
@@ -773,43 +773,44 @@ function appsPage() {
   });
 }
 
-// apps.apple.com without a region segment can resolve to the visitor's own
-// App Store account/IP region, which skews toward the US store even when the
-// page is being read in Chinese; force the China storefront for zh and leave
-// the configured URL (Apple's own region auto-detection) for en.
-function appStoreUrlForLocale(url, locale) {
-  if (locale !== "zh") return url;
-  return url.replace("https://apps.apple.com/app/", "https://apps.apple.com/cn/app/");
+// Prefer the China storefront on the Chinese page. When the resolved storefront
+// is the US, use that listing for both languages.
+function appStoreUrlForLocale({ id, storefront }, locale) {
+  const region = storefront === "cn" && locale === "en" ? "" : "/" + storefront;
+  return "https://apps.apple.com" + region + "/app/id" + id;
 }
 
 function appDownloadAction(app) {
-  if (app.appStore) {
-    // App Store 地址必须来自内容配置；新窗口属性可避免外部页面控制本站标签页。
+  if (app.appStore?.storefront) {
     const ariaLabelZh = escapeHtml(appName(app, "zh") + " App Store");
     const ariaLabelEn = escapeHtml(appName(app, "en") + " App Store");
-    const zhUrl = appStoreUrlForLocale(app.appStore.url, "zh");
-    const enUrl = appStoreUrlForLocale(app.appStore.url, "en");
+    const zhUrl = appStoreUrlForLocale(app.appStore, "zh");
+    const enUrl = appStoreUrlForLocale(app.appStore, "en");
     return (
       '<span class="lang-copy lang-zh"><a class="button button-dark" href="' + zhUrl +
         '" target="_blank" rel="noopener noreferrer" aria-label="' + ariaLabelZh + '">' +
-        app.appStore.label.zh + " ↗</a></span>" +
+        "前往 App Store ↗</a></span>" +
       '<span class="lang-copy lang-en"><a class="button button-dark" href="' + enUrl +
         '" target="_blank" rel="noopener noreferrer" aria-label="' + ariaLabelEn + '">' +
-        app.appStore.label.en + " ↗</a></span>"
+        "View on the App Store ↗</a></span>"
     );
   }
 
-  return '<a class="button button-dark" href="' + app.download + '">' +
+  return '<a class="button button-dark" href="#download-coming-soon">' +
     bi("下载即将开放", "Download coming soon") + "</a>";
 }
 
 function appPage(app, posts) {
   const appPosts = postsForApp(posts, app.slug);
+  const storeAvailable = Boolean(app.appStore?.storefront);
+  const status = app.status ?? (storeAvailable
+    ? { zh: "已上架", en: "Released" }
+    : { zh: "准备上架", en: "Preparing for release" });
   const content =
     '<section class="app-hero section app-' + app.accent + '"><div class="app-hero-copy"><a class="back-link" href="/apps/">← ' + bi("所有 App", "All apps") + "</a>" +
       '<div class="app-title-row"><span class="app-icon app-icon-large">' + (app.icon ? '<img src="' + app.icon + '" alt="" loading="lazy">' : app.monogram) + "</span><div><span class=\"eyebrow\">" + bi(app.kind.zh, app.kind.en) + "</span><h1>" + renderAppName(app, true) + "</h1></div></div>" +
       bi(app.tagline.zh, app.tagline.en, "p", "app-hero-tagline") + bi(app.description.zh, app.description.en, "p", "app-hero-description") +
-      '<div class="app-hero-actions"' + (app.appStore ? "" : ' id="download-coming-soon"') + ">" + appDownloadAction(app) + '<span class="status-dot">' + bi(app.status.zh, app.status.en) + "</span></div>" +
+      '<div class="app-hero-actions"' + (storeAvailable ? "" : ' id="download-coming-soon"') + ">" + appDownloadAction(app) + '<span class="status-dot">' + bi(status.zh, status.en) + "</span></div>" +
     '</div><div class="app-hero-visual">' + visual(app) + "</div></section>" +
     '<section class="app-facts"><div><span>' + bi("平台", "Platform") + "</span><strong>" + app.platform + "</strong></div><div><span>" +
       bi("版本", "Version") + "</span><strong>" + app.version + "</strong></div><div><span>" + bi("系统要求", "Requires") + "</span><strong>" + app.system + "</strong></div></section>" +
@@ -922,9 +923,9 @@ async function buildFeeds(posts) {
 }
 
 async function main() {
-  // Production builds may resolve public App Store versions dynamically. Local
+  // Production builds may resolve public App Store metadata dynamically. Local
   // builds remain offline and use content/apps.mjs unless explicitly enabled.
-  await synchronizeAppStoreVersions(apps, {
+  await synchronizeAppStoreMetadata(apps, {
     enabled: process.env.FETCH_APP_STORE_METADATA === "1",
   });
 

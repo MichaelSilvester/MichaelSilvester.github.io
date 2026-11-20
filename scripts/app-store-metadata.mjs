@@ -10,7 +10,7 @@ export function versionFromLookupPayload(payload, expectedID) {
   const matchingResult = payload.results.find((result) =>
     String(result?.trackId ?? "") === String(expectedID)
   );
-  const version = matchingResult?.version?.trim();
+  const version = typeof matchingResult?.version === "string" ? matchingResult.version.trim() : "";
 
   // App Store versions are numeric dot-separated values. Rejecting any other
   // response keeps untrusted remote text out of generated HTML.
@@ -56,33 +56,39 @@ function requestLookup(appID, country) {
   });
 }
 
-async function fetchAppStoreVersion(appID) {
-  // Try both storefronts because an app can become visible in one region before
-  // another during release. The version number itself is shared by this site.
-  for (const country of ["cn", "us"]) {
-    const payload = await requestLookup(appID, country);
-    const version = versionFromLookupPayload(payload, appID);
-    if (version) return version;
+async function fetchAppStoreMetadata(appID) {
+  // The same result supplies the version and the storefront for the download link.
+  let lookupError;
+  for (const storefront of ["cn", "us"]) {
+    try {
+      const payload = await requestLookup(appID, storefront);
+      const version = versionFromLookupPayload(payload, appID);
+      if (version) return { version, storefront };
+    } catch (error) {
+      lookupError = error;
+    }
   }
+  if (lookupError) throw lookupError;
   return null;
 }
 
-export async function synchronizeAppStoreVersions(apps, { enabled = false } = {}) {
+export async function synchronizeAppStoreMetadata(apps, { enabled = false } = {}) {
   if (!enabled) return;
 
   for (const app of apps) {
     if (!app.appStore?.id) continue;
 
     try {
-      const storeVersion = await fetchAppStoreVersion(app.appStore.id);
-      if (storeVersion) {
-        app.version = storeVersion;
-        console.log("Resolved " + app.name + " App Store version: " + storeVersion);
+      const metadata = await fetchAppStoreMetadata(app.appStore.id);
+      if (metadata) {
+        app.version = metadata.version;
+        app.appStore.storefront = metadata.storefront;
+        console.log("Resolved " + app.name + " App Store version: " + metadata.version + " (" + metadata.storefront + ")");
       } else {
         console.warn("App Store metadata unavailable for " + app.name + "; using fallback " + app.version + ".");
       }
     } catch (error) {
-      console.warn("Unable to resolve " + app.name + " App Store version; using fallback " + app.version + ": " + error.message);
+      console.warn("Unable to resolve " + app.name + " App Store metadata; using fallback " + app.version + ": " + error.message);
     }
   }
 }
