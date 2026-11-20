@@ -803,9 +803,9 @@ function appDownloadAction(app) {
 function appPage(app, posts) {
   const appPosts = postsForApp(posts, app.slug);
   const storeAvailable = Boolean(app.appStore?.storefront);
-  const status = app.status ?? (storeAvailable
+  const status = storeAvailable
     ? { zh: "已上架", en: "Released" }
-    : { zh: "准备上架", en: "Preparing for release" });
+    : { zh: "准备上架", en: "Preparing for release" };
   const content =
     '<section class="app-hero section app-' + app.accent + '"><div class="app-hero-copy"><a class="back-link" href="/apps/">← ' + bi("所有 App", "All apps") + "</a>" +
       '<div class="app-title-row"><span class="app-icon app-icon-large">' + (app.icon ? '<img src="' + app.icon + '" alt="" loading="lazy">' : app.monogram) + "</span><div><span class=\"eyebrow\">" + bi(app.kind.zh, app.kind.en) + "</span><h1>" + renderAppName(app, true) + "</h1></div></div>" +

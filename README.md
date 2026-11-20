@@ -52,4 +52,4 @@ npm run check
 
 首次发布需要在 GitHub 仓库的 **Settings → Pages → Build and deployment** 中，将 Source 选择为 **GitHub Actions**。之后推送到 `main` 分支即可自动发布。
 
-部署构建会通过 Apple Lookup 查询已配置的 App Store ID。查询到有效版本时，同步更新版本号和下载入口，优先使用中国区，回退到美国区。工作流每天定时重新部署。未查到有效版本时，构建使用配置中的兜底版本和商店地区。没有可用商店地区的 App 显示「下载即将开放」。本地构建默认离线，可运行 `FETCH_APP_STORE_METADATA=1 npm run build` 验证联网同步。
+部署构建会通过 Apple Lookup 查询已配置的 App Store ID，优先使用中国区，回退到美国区。查到有效版本时，同一次构建会更新版本号，显示「已上架」并开放下载。工作流每天定时重新部署。未查到有效版本时，构建使用配置中的兜底版本和商店地区。没有可用商店地区的 App 显示「准备上架」和「下载即将开放」。本地构建默认离线，可运行 `FETCH_APP_STORE_METADATA=1 npm run build` 验证联网同步。

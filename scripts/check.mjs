@@ -221,11 +221,18 @@ for (const name of ["PrimePlayer", "MagicDesk", "Picturium", "Diple", "Arcula", 
   if (!homepage.includes(name)) throw new Error("Homepage is missing " + name);
 }
 
-// Check both languages and allow either storefront selected at build time.
+// The release status must match the download action in both languages.
 for (const app of apps) {
   const page = await readFile(join(root, "dist", "apps", app.slug, "index.html"), "utf8");
   const actions = page.match(/<div class="app-hero-actions"[^>]*>.*?<\/div>/)?.[0] ?? "";
-  if (actions.includes('href="#download-coming-soon"')) {
+  const comingSoon = actions.includes('href="#download-coming-soon"');
+  const [statusZh, statusEn] = comingSoon ? ["准备上架", "Preparing for release"] : ["已上架", "Released"];
+  const expectedStatus = '<span class="status-dot"><span class="lang-copy lang-zh">' + statusZh +
+    '</span><span class="lang-copy lang-en">' + statusEn + "</span></span>";
+  if (!actions.includes(expectedStatus)) {
+    throw new Error(app.name + " has a release status that differs from its download action");
+  }
+  if (comingSoon) {
     if (app.appStore?.storefront || !actions.includes('id="download-coming-soon"') ||
         !actions.includes("下载即将开放") || !actions.includes("Download coming soon")) {
       throw new Error(app.name + " has an incorrect download placeholder");
@@ -240,8 +247,8 @@ for (const app of apps) {
     hasStoreLink("https://apps.apple.com/app/id" + id, "View on the App Store");
   const usStoreUrl = "https://apps.apple.com/us/app/id" + id;
   const usLinks = hasStoreLink(usStoreUrl, "前往 App Store") && hasStoreLink(usStoreUrl, "View on the App Store");
-  if (!id || !(chinaLinks || usLinks) || actions.includes("准备上架") || actions.includes("Preparing for release")) {
-    throw new Error(app.name + " has incorrect App Store links or release status");
+  if (!id || !(chinaLinks || usLinks)) {
+    throw new Error(app.name + " has incorrect App Store links");
   }
 }
 

@@ -9,7 +9,6 @@ export const apps = [
     monogram: "P",
     icon: "/assets/icons/primeplayer.png",
     platform: "iPhone · iPad",
-    status: { zh: "持续开发中", en: "In active development" },
     kind: { zh: "视频播放器", en: "Video player" },
     tagline: {
       zh: "播放、整理与传输视频。",
@@ -47,7 +46,6 @@ export const apps = [
     monogram: "M",
     icon: "/assets/icons/magicdesk.png",
     platform: "macOS",
-    status: { zh: "持续开发中", en: "In active development" },
     kind: { zh: "动态壁纸播放器", en: "Live wallpaper player" },
     tagline: {
       zh: "把图片、GIF、视频和网页放到桌面。",
@@ -81,7 +79,6 @@ export const apps = [
     monogram: "P",
     icon: "/assets/icons/picturium.png",
     platform: "macOS",
-    status: { zh: "持续开发中", en: "In active development" },
     kind: { zh: "图片查看与编辑工具", en: "Image viewer and editor" },
     tagline: {
       zh: "批量查看、编辑与叠加图片和 GIF。",
@@ -115,7 +112,6 @@ export const apps = [
     monogram: "D",
     icon: "/assets/icons/diple.png",
     platform: "iPhone · iPad",
-    status: { zh: "持续开发中", en: "In active development" },
     kind: { zh: "Markdown 笔记", en: "Markdown Note" },
     tagline: {
       zh: "写作、整理，并把文稿编成自己的作品。",
@@ -152,7 +148,6 @@ export const apps = [
     monogram: "A",
     icon: "/assets/icons/arcula.png",
     platform: "iPhone · iPad",
-    status: { zh: "持续开发中", en: "In active development" },
     kind: { zh: "私密相册", en: "Private photo vault" },
     tagline: {
       zh: "把私密照片与视频，加密留在自己手中。",
@@ -169,6 +164,7 @@ export const apps = [
     accent: "blue",
     version: appStoreVersionFallback,
     system: "iOS / iPadOS 18+",
+    appStore: { id: "6818737988" },
     features: [
       { zh: "照片、视频、实况照片与 GIF 本地加密", en: "Local encryption for photos, videos, Live Photos, and GIFs" },
       { zh: "文件夹整理与浏览器导入", en: "Folder organization and Browser Import" },
@@ -183,7 +179,6 @@ export const apps = [
     monogram: "S",
     icon: "/assets/icons/sudopalace.png",
     platform: "iPhone · iPad",
-    status: { zh: "持续开发中", en: "In active development" },
     kind: { zh: "数独游戏", en: "Sudoku game" },
     tagline: {
       zh: "每天一道挑战，从入门到大师。",
@@ -266,8 +261,9 @@ export const apps = [
       en: "Move with the left joystick, attack automatically, and trigger your active skill on the right. Two characters, six base weapons, and a full run are free. All six maps unlock through sequential victories. Permanent packs and memberships provide characters, weapons, skins, and pets without skipping map or difficulty progression. Spend earned Soul Embers on talents and run supplies.",
     },
     accent: "orange",
-    version: "1.0.0",
+    version: appStoreVersionFallback,
     system: "iOS / iPadOS 17+",
+    appStore: { id: "6831865563" },
     features: [
       { zh: "六张免费地图，按通关顺序深入", en: "Six free maps with sequential progression" },
       { zh: "六名角色与各自主动技能", en: "Six characters with distinct active skills" },
