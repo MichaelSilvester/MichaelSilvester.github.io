@@ -6,11 +6,11 @@ category: legal
 featured: false
 titleZh: Picturium 隐私政策
 titleEn: Picturium Privacy Policy
-excerptZh: 说明 Picturium 如何在 Mac 本地处理你选择的图片、编辑数据与设置，App 不含网络权限，以及 App Store 购买、诊断日志与用户选择。
-excerptEn: How Picturium handles images, edits, and settings locally on your Mac. The App has no network entitlement; also covers App Store purchases, diagnostic logs, and your choices.
+excerptZh: 说明 Picturium 如何在 Mac 本地处理图片、编辑数据和设置，以及如何通过 App Store 验证会员、识别既有购买和恢复购买。
+excerptEn: Learn how Picturium handles images, edits, and settings on your Mac and uses the App Store to verify membership, recognize previous purchases, and restore access.
 ---
 <!-- zh -->
-**最后更新：2026 年 8 月 5 日**
+**最后更新：2026 年 12 月 20 日**
 
 **生效日期：2026 年 8 月 5 日**
 
@@ -26,7 +26,7 @@ Picturium 的设计与数据处理方式如下：
 - 不包含广告、第三方行为分析 SDK 或跟踪代码；
 - 不申请网络访问权限，App 本身不会向任何服务器发送你的图片或编辑内容；
 - 完全在你的 Mac 本地处理图片、编辑数据和设置；
-- 你的购买由 Apple App Store 处理，开发者不运营收集你使用数据的服务器。
+- 购买和恢复购买由 Apple App Store 处理。开发者不运营收集你使用数据的服务器。
 
 ## 2. 本 App 在本地处理的信息
 
@@ -44,7 +44,7 @@ Picturium 的设计与数据处理方式如下：
 
 当你打开文件、将文件拖入本 App，或使用“打开文件夹”浏览图片时，macOS 会让你选择要使用的文件或文件夹。本 App 的沙盒权限仅允许读写你主动选择的文件，并可能创建安全范围书签，以便之后继续访问该文件或文件夹，且不必每次都重新弹出选择面板。
 
-本 App 支持将编辑结果保存回原始文件。保存操作会先写入临时文件，再原子替换原文件，以降低保存过程中数据损坏的风险；但这仍会覆盖原始文件内容。请在编辑重要或唯一的图片前自行保留备份。
+选择“保存为当前图片”时，本 App 会先写入临时文件，再替换原文件。此操作会覆盖原图，免费版的处理结果还会带有水印。若要保留原图，请选择“保存为新图片”，使用不同的文件名或位置，并为重要图片保留备份。
 
 为了加快文件夹浏览和缩略图显示，本 App 可能在其应用支持目录中保存缩略图缓存。清理缓存或卸载本 App 会移除这些本地缓存，不会影响你的原始图片文件。
 
@@ -63,11 +63,13 @@ Picturium 的设计与数据处理方式如下：
 
 本 App 未申请网络访问权限，不会主动连接互联网，也不包含广告网络、分析 SDK 或第三方跟踪代码。你在使用本 App 查看、编辑和保存图片的过程中，相关数据不会离开你的 Mac。
 
-唯一涉及网络的环节是通过 Apple App Store 下载、安装和购买本 App，该环节完全由 Apple 处理，详见下一条。
+下载和安装 App、加载商品信息、验证会员权益、购买或恢复购买时，系统可能连接 Apple 的 App Store 服务。会员验证不需要上传图片或编辑内容。
 
-## 6. App Store 购买
+## 6. App Store 购买与会员验证
 
-Picturium 是一款一次性付费下载的 App，具体价格以 App Store 商品页面显示为准。完成购买后，你可以在拥有同一 Apple 账户的兼容设备上重新下载安装，无需在本 App 内另行购买或恢复购买。
+Picturium 可免费下载，提供一次性去除水印的会员内购。App 通过 StoreKit 核验购买记录和会员权益。为识别此前付费下载的用户，App 也会检查 Apple 提供的首次购买版本。最近一次验证的会员状态会缓存在本机，用于判断是否显示水印。
+
+选择“恢复购买”时，App 会请求 Apple 刷新交易记录并重新核验权益。请使用原购买账户，系统可能要求你登录。
 
 商品信息、定价、付款、税费、促销和交易记录均由 Apple 通过 App Store 处理。开发者不运营收集购买信息的服务器，也无法访问你的支付卡号、支付密码或完整支付凭据。Apple 依据其 [App Store 与隐私说明](https://www.apple.com/legal/privacy/data/zh-cn/appstore/) 和适用政策处理相关信息。
 
@@ -146,7 +148,7 @@ Apple App Store 属于独立第三方，其数据处理受 Apple 自身政策约
 关联文档：[Picturium 用户协议](/journal/picturium-terms-of-use/)
 
 <!-- en -->
-**Last Updated: August 5, 2026**
+**Last Updated: December 20, 2026**
 
 **Effective Date: August 5, 2026**
 
@@ -162,7 +164,7 @@ Picturium is designed and handles data as follows:
 - Does not include advertising, third-party behavioral analytics SDKs, or tracking code;
 - Does not request network access; the App itself never sends your images or edits to any server;
 - Processes images, edits, and settings entirely on your Mac; and
-- Has its purchase handled by the Apple App Store; the Developer does not operate a server that collects your usage data.
+- Apple handles purchases and restores through the App Store. The Developer does not operate a server that collects your usage data.
 
 ## 2. Information Processed Locally
 
@@ -180,7 +182,7 @@ This data is used to display your images, support editing, and preserve your pre
 
 When you open a file, drag a file into the App, or use “Open Folder” to browse images, macOS lets you choose the file or folder you want to use. The App’s sandbox permission allows read-write access only to files or folders you select, and it may create security-scoped bookmarks so it can access them again later without prompting you every time.
 
-The App supports saving edits back to the original file. A save first writes to a temporary file and then atomically replaces the original to reduce the risk of corruption during the save, but it still overwrites the original file’s content. Keep your own backup before editing an important or irreplaceable image.
+When you choose “Replace Current Image,” the App writes a temporary file before replacing the original. This overwrites the original image, and the free version adds a watermark to the result. To keep the original, choose “Save as New Image” and use a different filename or location. Back up important images.
 
 To speed up folder browsing and thumbnail display, the App may store a thumbnail cache in its Application Support directory. Clearing the cache or uninstalling the App removes this local cache without affecting your original image files.
 
@@ -199,11 +201,13 @@ You can review or revoke these permissions in macOS System Settings. Revoking a 
 
 The App does not request network access, does not initiate internet connections on its own, and does not include an ad network, analytics SDK, or third-party tracking code. While you view, edit, and save images with the App, that data does not leave your Mac.
 
-The only network-related step is downloading, installing, and purchasing the App through the Apple App Store, which Apple handles entirely, as described next.
+The system may connect to Apple’s App Store services to download or install the App, load product information, verify membership, or make or restore a purchase. Membership checks do not require uploading images or edits.
 
-## 6. App Store Purchases
+## 6. App Store Purchases and Membership Verification
 
-Picturium is a one-time paid download; the actual price is shown on the App Store product page. After purchase, you can redownload and install the App on compatible devices signed in with the same Apple Account, with no separate in-app purchase or restoration required.
+Picturium is free to download and offers a one-time in-app purchase to remove watermarks. The App uses StoreKit to check transactions and membership. It also checks the version originally purchased, as reported by Apple, to recognize customers who paid to download the App. Picturium caches the last verified membership status on your Mac to determine whether to show a watermark.
+
+When you select “Restore Purchases,” the App asks Apple to refresh transaction records and checks membership again. Use the original Apple Account. The system may ask you to sign in.
 
 Product information, pricing, payment, taxes, promotions, and transaction records are handled by Apple through the App Store. The Developer does not operate a server that collects purchase information and cannot access your payment-card number, payment password, or complete payment credentials. Apple processes relevant information under its [App Store & Privacy notice](https://www.apple.com/legal/privacy/data/en/appstore/) and applicable policies.
 

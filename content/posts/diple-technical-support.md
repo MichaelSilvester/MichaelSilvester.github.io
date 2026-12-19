@@ -6,8 +6,8 @@ category: support
 featured: false
 titleZh: Diple 开发者技术支持
 titleEn: Diple Technical Support
-excerptZh: Diple 常见问题、购买帮助与故障排查，包括文稿链接、合集、多格式导出、备份迁移、系统搜索与访问保护。
-excerptEn: Diple FAQs, purchase assistance, and troubleshooting for document links, Collections, export formats, backups, device transfers, system search, and access protection.
+excerptZh: 了解如何导入文稿、用标签筛选、浏览动态流、编排合集，以及导出、备份、迁移和保护文稿。
+excerptEn: Learn how to import documents, filter by tag, browse the feed, organize Collections, and export, back up, transfer, and protect your work.
 ---
 <!-- zh -->
 使用 Diple 时遇到问题？你可以在下面查看常见问题、购买帮助和故障排查步骤，也可以联系我们获取进一步支持。
@@ -18,7 +18,19 @@ excerptEn: Diple FAQs, purchase assistance, and troubleshooting for document lin
 
 ### 如何创建新文稿？
 
-在“文稿”标签页中，轻点新建按钮，可以选择创建 Markdown 或纯文本文稿。你也可以先创建文件夹，再在文件夹内创建文稿，方便按主题整理。
+在“文稿”中轻点新建按钮，选择 Markdown 或纯文本。也可以先进入文件夹再新建。想从文稿库首页快速开始，可在“设置”中开启“悬浮新建按钮”。使用会员主题时，还能让按钮显示该主题的专属图案。
+
+### 如何从文件或电脑导入文稿？
+
+在“工具”>“文件导入”中选择 Markdown、TXT 或 Diple 文稿，导入到指定文件夹。也可以让两台设备连接同一可信 Wi-Fi，打开“工具”>“浏览器导入”，在电脑浏览器中访问页面显示的地址并上传文稿。上传的文稿会出现在“文稿”根目录。
+
+### 怎样按标签查找文稿？
+
+在正文中输入 #旅行 或 #日记，然后打开“列表”>“标签”。选中多个标签时，只显示同时包含这些标签的文稿。受保护文件夹中的文稿不参与标签筛选。
+
+### 如何直接预览正文和图片？
+
+在“设置”的“文稿列表样式”中选择“动态流”，就能在文稿列表里查看正文与图片缩略图。
 
 ### 支持哪些 Markdown 语法？
 
@@ -26,7 +38,7 @@ Diple 支持标题、加粗、斜体、行内代码、代码块（支持多种�
 
 ### 编辑器有哪些显示模式？
 
-Diple 提供沉浸式（所见即所得）、实时预览、纯预览和源码四种显示模式，可以在文稿编辑界面中切换，满足不同的写作和校对习惯。
+编辑 Markdown 文稿时，可以在“实时”“沉浸”“预览”和“源码”之间切换。“预览”用于只读浏览。
 
 ### 文稿会自动保存吗？
 
@@ -48,7 +60,7 @@ Diple 提供沉浸式（所见即所得）、实时预览、纯预览和源码�
 
 ### 如何创建和整理合集？
 
-在“合集”标签页中新建合集，可以设置名称、简介、文稿类型、章节编号和封面。进入合集后，可以创建章节、调整文稿顺序，并通过目录和连续阅读浏览整册内容。阅读位置会保存在设备本地，方便下次继续。
+打开“列表”>“合集”，新建合集后，可以设置名称、简介、文稿类型、章节编号和封面。进入合集后，可以创建章节、调整文稿顺序，并通过目录和连续阅读浏览整册内容。阅读位置会保存在设备本地，方便下次继续。免费版可创建 5 个合集，Diple Pro 不限数量。
 
 ### 把文稿添加到合集时，“加入”和“引用”有什么区别？
 
@@ -56,29 +68,35 @@ Diple 提供沉浸式（所见即所得）、实时预览、纯预览和源码�
 
 ### 如何导出合集或隐藏合集文件夹？
 
-可以把整册合集导出为一个文档，也可以在“设置”>“文件操作”中隐藏文稿页里的合集文件夹。隐藏后，合集中的文稿仍可从“合集”标签页查看和编辑。
+可以把单个合集导出为一份文档。若在“设置”>“文件操作”中隐藏合集文件夹，仍可从“列表”>“合集”查看和编辑其中的文稿。
 
-### 如何加密文件夹？
+### 如何保护文件夹或合集？
 
-在文件夹的操作菜单中选择“加密文件夹”，然后设置密码，或者在设备支持时启用 Face ID / Touch ID。App 进入后台后，加密文件夹会自动重新锁定。
+使用 Diple Pro 时，长按文件夹或合集，通过操作菜单设置密码、面容 ID 或触控 ID 验证。会员到期后，文件夹和合集的验证会暂停，原有设置保留，续费后自动恢复。
 
-### 忘记加密文件夹密码怎么办？
+### 忘记密码怎么办？
 
-密码存储在你的设备本地，开发者无法远程查看或重置。如果同时启用了 Face ID 或 Touch ID，可以尝试使用生物识别解锁；否则在多数情况下我们无法帮助恢复加密文件夹中的内容。请谨慎设置密码，并避免使用容易忘记的组合。
+开发者无法远程查看或重置密码。若设有密码提示，可先查看提示。备份密码与文件夹密码相互独立，忘记备份密码将无法恢复该备份。
 
 ### 删除的文稿或文件夹去了哪里？
 
 文件夹删除后会移入废纸篓。文稿的处理方式取决于“设置”>“文件操作”>“删除文稿”：选择“加入废纸篓”时可以在到期前恢复；选择“直接删除”时会立即永久删除，无法从废纸篓恢复。
 
-废纸篓中的项目通常保留约一个月后自动清除，你也可以提前恢复或手动清空。开启“废纸篓加密”后，如果其中包含来自加密文件夹的项目，浏览废纸篓前需要通过 Face ID 或 Touch ID 验证。
+废纸篓中的项目通常保留约一个月，你可以提前恢复或手动清空。
+
+### 如何保护废纸篓和浏览记录？
+
+在“设置”>“数据安全”中开启“记录保护”需要 Diple Pro。废纸篓或浏览记录中有来自受保护文件夹的文稿时，打开相应列表需要通过生物识别验证。已开启的记录保护在会员到期后仍然生效。
 
 ### 如何导出或分享文稿？
 
-文稿可按原始类型导出为 Markdown 或 TXT，也可选择 Diple 文稿、Word、PDF、HTML 或图片。图片可按阅读样式导出并保存至相册；Diple 文稿将正文与引用的本地图片、视频打包，在另一台设备的 Diple 中打开即可导入。还支持批量导出、整文件夹导出和整册合集导出。
+文稿可按原始类型导出为 Markdown 或 TXT，也可选择 Diple 文稿、Word、PDF、HTML 或图片。图片可按阅读样式导出并保存至相册。Diple 文稿将正文与引用的本地图片、视频打包，在另一台设备的 Diple 中打开即可导入。
+
+免费版的 PDF、Word、HTML 和 PNG 图片导出共用每月 5 次额度，单个合集导出为这些格式也计入额度。Markdown 和 TXT 导出不限次数。Diple Pro 的专业导出不限次数，还支持批量导出和整文件夹导出。
 
 ### 如何备份或迁移文稿库？
 
-在“工具”中打开“数据备份”，可以生成备份、设置密码和密码提示，再导出保存。恢复时按恢复规则合并文稿、文件夹、合集与历史版本。
+数据备份和数据迁移都需要 Diple Pro。打开“工具”>“数据备份”，按提示验证身份后生成备份。备份可能包含受保护的文稿和密码，建议设置单独的备份密码，导出后妥善保管。恢复时会按所选规则合并文稿、文件夹、合集和历史版本。
 
 两台设备都在身边时，打开两边的“工具”>“数据迁移”，连接附近设备并选择全部或部分内容。文稿的本地图片、备注、历史版本和合集编排会一起迁移。无需连接同一个 Wi-Fi，完成前请保持两台设备上的 Diple 都在前台。
 
@@ -139,7 +157,19 @@ Having trouble using Diple? Find answers to common questions, purchase assistanc
 
 ### How do I create a new document?
 
-Tap the new-document button on the “Documents” tab and choose a Markdown or plain-text document. You can also create a folder first and then add documents inside it to keep things organized by topic.
+In Documents, tap the new document button and choose Markdown or plain text. You can also start inside a folder. Turn on “Floating New Document Button” in Settings for quick access from the library home screen. Pro themes can give the button a matching design.
+
+### How do I import documents from Files or a computer?
+
+Open Tools > File Import to select Markdown, TXT, or Diple documents and choose a destination folder. For browser uploads, connect both devices to the same trusted Wi-Fi network. Open Tools > Browser Import and enter the address shown in Diple in your computer’s browser. Uploaded documents appear at the top level of Documents.
+
+### How do I find documents by tag?
+
+Type #travel or #journal in the body, then open Lists > Tags. Select multiple tags to see only documents that contain all of them. Documents in protected folders are excluded.
+
+### How do I preview text and images in the list?
+
+In Settings, choose Feed under Document List Style to see text and image thumbnails in the document list.
 
 ### Which Markdown syntax is supported?
 
@@ -147,7 +177,7 @@ Diple supports headings, bold, italic, inline code, code blocks with syntax high
 
 ### What display modes does the editor offer?
 
-Diple offers four display modes — immersive (WYSIWYG), live preview, preview-only, and source — that you can switch between while editing to match different writing and proofreading habits.
+When working with Markdown, switch between Live, Immersive, Preview, and Source. Preview is read-only.
 
 ### Does Diple save documents automatically?
 
@@ -169,7 +199,7 @@ Type [[Document Name]] in the body, or choose “Link to Document” from the fo
 
 ### How do I create and organize a Collection?
 
-Create a Collection from the “Collections” tab and choose its name, summary, document type, chapter numbering, and cover. Inside a Collection, you can create chapters, arrange documents, and read the whole work using its table of contents and continuous reading. Your reading position is saved locally so you can continue later.
+Open Lists > Collections, create a Collection, and choose its name, summary, document type, chapter numbering, and cover. Inside a Collection, you can create chapters, arrange documents, and read the whole work using its table of contents and continuous reading. Your reading position is saved locally so you can continue later. The free version lets you create up to five Collections. Diple Pro has no limit.
 
 ### What is the difference between “Add” and “Reference” in a Collection?
 
@@ -177,29 +207,35 @@ Create a Collection from the “Collections” tab and choose its name, summary,
 
 ### How do I export a Collection or hide Collection folders?
 
-Export a whole Collection as one document, or hide Collection folders from the Documents tab through “Settings” > “File Operations.” When hidden, documents in a Collection remain available for viewing and editing from the “Collections” tab.
+You can export a single Collection as one document. Even if you hide Collection folders under Settings > File Operations, you can still view and edit their documents in Lists > Collections.
 
-### How do I encrypt a folder?
+### How do I protect a folder or Collection?
 
-Choose “Encrypt Folder” from the folder action menu, then set a password or enable Face ID / Touch ID if your device supports it. Encrypted folders automatically re-lock when the App enters the background.
+With Diple Pro, touch and hold the folder or Collection and choose a password, Face ID, or Touch ID in the action menu. Verification pauses when your membership expires. Your settings are retained and verification resumes when you renew.
 
-### What if I forget my encrypted-folder password?
+### What if I forget my password?
 
-Passwords are stored locally on your device, and the Developer cannot view or reset them remotely. If Face ID or Touch ID is also enabled, try unlocking with biometrics; otherwise, we generally cannot help recover the contents of an encrypted folder. Choose passwords carefully and avoid combinations you might forget.
+The developer cannot view or reset your password remotely. Check your password hint if you set one. A backup password is separate from a folder password. You need it to restore a password-protected backup.
 
 ### Where do deleted documents and folders go?
 
 Deleted folders are moved to Trash. What happens to documents depends on “Settings” > “File Operations” > “Delete Documents”: choose “Move to Trash” to make them recoverable until they expire, or choose “Delete Immediately” to remove them permanently without sending them to Trash.
 
-Items in Trash are generally retained for approximately one month before being automatically removed. You can restore them earlier or empty Trash manually. When “Protect Trash” is enabled and Trash contains items from encrypted folders, Face ID or Touch ID authentication is required before you can browse it.
+Items generally stay in Trash for about a month. You can restore them sooner or empty Trash manually.
+
+### How do I protect Trash and Browsing History?
+
+With Diple Pro, turn on Record Protection under Settings > Data Security. Opening Trash or Browsing History requires biometric authentication when that list contains documents from protected folders. Once enabled, Record Protection stays active if your membership expires.
 
 ### How do I export or share a document?
 
-Export in the document’s original format, Markdown or TXT, or choose a Diple Document, Word, PDF, HTML, or an image. Image export uses the reading layout and can save directly to Photos. A Diple Document packages the body with its referenced local images and videos, ready to open and import in Diple on another device. Batch export, whole-folder export, and whole-Collection export are also supported.
+Export in the document’s original format, Markdown or TXT, or choose a Diple Document, Word, PDF, HTML, or an image. Image export uses the reading layout and can save directly to Photos. A Diple Document packages the body with its referenced local images and videos, ready to open and import in Diple on another device.
+
+The free version includes five exports per month across PDF, Word, HTML, and PNG combined. Exporting a single Collection in one of these formats also counts. Markdown and TXT exports are unlimited. Diple Pro removes the monthly limit and supports batch and whole-folder exports.
 
 ### How do I back up or transfer my library?
 
-Open Tools > Data Backup to generate a backup, add a password and hint, and export it for storage. Restoring merges documents, folders, Collections, and Version History according to the restore rules.
+Data Backup and Data Migration both require Diple Pro. Open Tools > Data Backup, follow the verification prompts, and generate a backup. It may contain protected documents and passwords. Set a separate backup password and keep the exported file safe. Restoring merges documents, folders, Collections, and Version History according to the rules you choose.
 
 When both devices are nearby, open Tools > Data Migration on each, connect to the other device, and select all or part of the content. Local images, notes, Version History, and Collection organization transfer with the documents. No shared Wi-Fi network is needed. Keep Diple in the foreground on both devices until the transfer finishes.
 

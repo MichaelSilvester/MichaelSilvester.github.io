@@ -6,11 +6,11 @@ category: legal
 featured: false
 titleZh: Picturium 用户协议
 titleEn: Picturium Terms of Use
-excerptZh: Picturium 用户协议，说明软件许可、图片内容、一次性购买、隐私、责任与争议解决等条款。
-excerptEn: The Picturium Terms of Use, covering the software license, image content, the one-time purchase, privacy, liability, and dispute resolution.
+excerptZh: Picturium 用户协议，涵盖软件许可、图片编辑、免费版水印、一次性会员购买、隐私与责任。
+excerptEn: Picturium’s terms for the software license, image editing, free-version watermarks, one-time membership purchase, privacy, and liability.
 ---
 <!-- zh -->
-**最后更新：2026 年 8 月 5 日**
+**最后更新：2026 年 12 月 20 日**
 
 **生效日期：2026 年 8 月 5 日**
 
@@ -30,7 +30,7 @@ excerptEn: The Picturium Terms of Use, covering the software license, image cont
 
 Picturium 是一款面向 macOS 的图片查看与编辑工具。其功能可能包括：
 
-- 打开并浏览常见图片格式、部分相机 RAW 格式和 GIF 等动态图片；
+- 在多个窗口中打开和浏览常见图片、部分相机 RAW 文件、GIF 和 APNG 动图。
 - 按文件夹浏览图片并生成缩略图；
 - 缩放、平移、旋转和查看图片；
 - 裁剪、旋转、涂鸦、添加文字标注，以及使用马赛克/像素化工具遮挡图片局部内容；
@@ -78,7 +78,7 @@ Picturium 的图片编辑、缩略图缓存和设置主要保存在你的 Mac �
 
 你理解并同意：
 
-- 使用“保存”将编辑结果写回原文件时，原始文件内容会被覆盖，该操作可能无法撤销；
+- “保存为当前图片”会覆盖原文件，可能无法撤销。免费版会在处理结果上添加水印。若要保留原图，请选择“保存为新图片”并使用不同的文件名或位置。
 - 原始文件被移动、重命名、删除或访问权限失效时，本 App 可能无法继续访问该文件；
 - 缩略图缓存可能因你清理缓存、卸载 App、系统清理、磁盘故障或其他原因丢失；
 - 你有责任在编辑重要或唯一的图片前，自行保留原始文件的备份。
@@ -94,11 +94,13 @@ Picturium 的图片编辑、缩略图缓存和设置主要保存在你的 Mac �
 
 你可以通过 macOS 系统设置管理这些权限。关闭权限可能导致相关功能不可用。
 
-## 7. 购买与定价
+## 7. 免费版、会员与恢复购买
 
-Picturium 是一款一次性付费下载的 App，不包含应用内购买或订阅。具体价格、货币、税费和促销以 App Store 商品页面显示的信息为准。
+Picturium 可免费下载。免费版提供看图和编辑功能，编辑预览和处理结果带水印。会员通过一次性非消耗型 App 内购买永久去除水印，无需订阅。价格、货币、税费和优惠以 Apple 的购买确认页面为准。
 
-购买、付款和交易记录由 Apple 通过 App Store 处理。你需要使用有效的 Apple 账户，并遵守 Apple 的付款与媒体服务条款。完成购买后，你可以在使用同一 Apple 账户的兼容设备上重新下载和安装本 App，无需另行付费。
+此前付费下载 Picturium 的用户经验证后直接享有会员权益，无需再次购买。重装或更换兼容的 Mac 后，请使用原购买账户登录 App Store。如会员权益未显示，可在会员页面选择“恢复购买”。
+
+购买、付款和交易记录由 Apple 通过 App Store 处理。你需要使用有效的 Apple 账户，并遵守 Apple 的付款与媒体服务条款。
 
 开发者可能在未来调整本 App 的定价、名称或购买方式，但不会影响你已经完成的购买。
 
@@ -192,7 +194,7 @@ Picturium 是一款一次性付费下载的 App，不包含应用内购买或订
 相关文档：[Picturium 隐私政策](/journal/picturium-privacy-policy/)
 
 <!-- en -->
-**Last Updated: August 5, 2026**
+**Last Updated: December 20, 2026**
 
 **Effective Date: August 5, 2026**
 
@@ -212,7 +214,7 @@ Your software license is also subject to the Apple [Standard End User License Ag
 
 Picturium is an image viewing and editing tool for macOS. Its features may include:
 
-- Opening and browsing common image formats, some camera RAW formats, and animated images such as GIF;
+- Opening common image formats, some camera RAW files, GIFs, and animated PNGs (APNGs) in multiple windows.
 - Browsing images by folder and generating thumbnails;
 - Zooming, panning, rotating, and viewing images;
 - Cropping, rotating, freehand drawing, adding text annotations, and using a mosaic/pixelation tool to redact part of an image;
@@ -260,7 +262,7 @@ Picturium’s edits, thumbnail cache, and settings are primarily stored locally 
 
 You understand and agree that:
 
-- Using “Save” to write an edit back to the original file overwrites its content, and this may be irreversible;
+- “Replace Current Image” overwrites the original file and may be irreversible. The free version adds a watermark to the result. To keep the original, choose “Save as New Image” and use a different filename or location.
 - The App may lose access if an original file is moved, renamed, deleted, or its permission becomes invalid;
 - The thumbnail cache may be lost when you clear it, uninstall the App, the system cleans storage, a disk fails, or for other reasons; and
 - You are responsible for keeping your own backup of an important or irreplaceable image before editing it.
@@ -276,11 +278,13 @@ To provide its features, the App may use:
 
 You can manage these permissions in macOS System Settings. Disabling a permission may make the related feature unavailable.
 
-## 7. Purchase and Pricing
+## 7. Free Version, Membership, and Restoring Purchases
 
-Picturium is a one-time paid download and does not include in-app purchases or subscriptions. The actual price, currency, taxes, and any promotion are determined by the App Store product page.
+Picturium is free to download. The free version includes image viewing and editing, with a watermark on editing previews and processed images. A one-time, non-consumable in-app purchase unlocks membership and permanently removes the watermark. There is no subscription. Apple’s purchase confirmation shows applicable prices, currency, taxes, and offers.
 
-Purchases, payment, and transaction records are processed by Apple through the App Store. You need a valid Apple Account and must comply with Apple’s payment and media-service terms. After purchase, you can redownload and reinstall the App on compatible devices signed in with the same Apple Account at no additional charge.
+Customers who paid to download Picturium receive membership upon verification at no extra charge. After reinstalling or switching to another compatible Mac, sign in to the App Store with the original Apple Account. If membership does not appear, choose “Restore Purchases” on the membership screen.
+
+Apple processes purchases, payments, and transaction records through the App Store. You need a valid Apple Account and must comply with Apple’s payment and media service terms.
 
 The Developer may adjust the App’s price, name, or purchase method in the future, without affecting a purchase you have already completed.
 

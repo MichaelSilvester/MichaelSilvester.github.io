@@ -5,8 +5,8 @@ category: product
 featured: true
 titleZh: PrimePlayer 的播放手势与快捷操作
 titleEn: Playback gestures and quick actions in PrimePlayer
-excerptZh: PrimePlayer 在 iPhone 和 iPad 上支持轻点、长按、滑动与双指手势，并提供隔空播放、画中画和截图入口。
-excerptEn: PrimePlayer supports taps, touch-and-hold, swipes, and two-finger gestures on iPhone and iPad, with AirPlay, Picture in Picture, and capture actions.
+excerptZh: 用手势控制进度、亮度、音量和画面大小，找到投屏、画中画、屏幕方向与截图按钮。
+excerptEn: Control playback, brightness, volume, and zoom with gestures and find the casting, Picture in Picture, orientation, and screenshot controls.
 ---
 <!-- zh -->
 ## 轻点、双击与长按
@@ -31,15 +31,11 @@ PrimePlayer 的播放页提供一组面向触屏的直接操作：
 
 PrimePlayer 支持双指捏合缩放视频画面，也可以用双指拖动画面位置。双指双击会把画面恢复到默认状态。
 
-## 右侧快捷操作
+## 播放页快捷操作
 
-播放页右侧提供三项快捷操作：
+底部左侧是“投屏”按钮。PrimePlayer Pro 用户可选择 AirPlay 或 DLNA，连接兼容设备。
 
-- 隔空播放：把内容投放到其他兼容设备。
-- 画中画：离开播放页后继续观看。
-- 截图：轻点保存当前画面，长按录制 GIF 动图。
-
-以上内容均来自 PrimePlayer 当前的播放手势指南。
+右侧三个按钮从上到下依次为画中画、屏幕方向和截图。播放兼容视频时，轻点画中画可以离开播放页继续观看。中间的按钮可切换横竖屏。轻点下方的截图按钮可保存当前画面，Pro 用户还可以长按录制 GIF。
 
 <!-- en -->
 ## Tap, double-tap, and touch and hold
@@ -66,10 +62,6 @@ PrimePlayer supports two-finger pinch-to-zoom and two-finger dragging to reposit
 
 ## Quick actions
 
-Three quick actions are available on the right side of the player:
+Tap Cast at the bottom left. With PrimePlayer Pro, you can choose AirPlay or DLNA to connect to a compatible device.
 
-- AirPlay: send playback to another compatible device.
-- Picture in Picture: keep watching after leaving the player screen.
-- Capture: tap to save a screenshot, or touch and hold to record a GIF.
-
-All details above come from PrimePlayer’s current playback gesture guide.
+On the right, the top button starts Picture in Picture for supported videos. The middle button switches between portrait and landscape. Tap the bottom button to save a screenshot or, with Pro, press and hold to record a GIF.

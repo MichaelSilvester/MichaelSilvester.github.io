@@ -13,7 +13,7 @@ excerptEn: Import M3U subscriptions, browse channels in dedicated playlists, fil
 
 ## 从一个订阅地址开始
 
-在“视频传输—网络视频”中粘贴 M3U 订阅地址，点击“解析视频”。识别为频道订阅后，可以查看导入信息、设置列表名称，再将频道导入播放列表。
+导入 IPTV 订阅需要 PrimePlayer Pro。在“视频传输—网络视频”中粘贴 M3U 订阅地址，点击“解析视频”。识别为频道订阅后，可以查看导入信息、设置列表名称，再将频道导入播放列表。
 
 同一个入口也可以继续添加普通视频或 HLS/M3U8 视频流。应用会区分单个视频与频道列表，让两类内容进入各自适合的位置。
 
@@ -46,7 +46,7 @@ Following [casting, content protection, and library migration](/journal/primepla
 
 ## Start with a subscription URL
 
-Paste an M3U subscription URL into Video Transfer > Online Video and tap “Parse Video.” When PrimePlayer identifies a channel subscription, review the import information, name the list, and import its channels into Playlists.
+Importing IPTV subscriptions requires PrimePlayer Pro. Paste an M3U subscription URL into Video Transfer > Online Video and tap “Analyze Video.” When PrimePlayer identifies a channel subscription, review the import information, name the list, and import its channels into Playlists.
 
 The same entry point still accepts individual videos and HLS/M3U8 streams. PrimePlayer distinguishes a single video from a channel list and organizes each accordingly.
 

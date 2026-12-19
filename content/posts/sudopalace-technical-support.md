@@ -10,7 +10,7 @@ excerptZh: 关卡解锁、三星挑战、提示与笔记、会员购买及本地
 excerptEn: Help with level unlocks, three-star goals, Hint and Notes, membership purchases, and local saved games.
 ---
 <!-- zh -->
-SudoPalace 适用于运行 iOS / iPadOS 17.0 及以上系统的 iPhone 和 iPad，支持英文和简体中文。如需帮助，请联系 [MichaelSilvesterCN+SudoPalace@gmail.com](mailto:MichaelSilvesterCN+SudoPalace@gmail.com)。
+SudoPalace 适用于运行 iOS / iPadOS 17.0 及以上系统的 iPhone 和 iPad，支持 28 种界面语言。如需帮助，请联系 [MichaelSilvesterCN+SudoPalace@gmail.com](mailto:MichaelSilvesterCN+SudoPalace@gmail.com)。
 
 ## 关卡与星级
 
@@ -22,9 +22,13 @@ SudoPalace 适用于运行 iOS / iPadOS 17.0 及以上系统的 iPhone 和 iPad�
 
 ### 怎样获得三星
 
-通关时错误次数为 0，未使用“提示”或“填格”，并在该难度的目标时间内完成，即可获得三星。目标时间为：简单 5 分钟、中等 8 分钟、困难 13 分钟、专家 20 分钟、大师 30 分钟。
+在目标时间内完成、错误不超过 2 次，且未使用“提示”或“填格”，即可获得三星。简单、中等、困难、专家和大师的目标时间依次为 5、8、13、20 和 30 分钟。
 
-笔记和撤销本身不影响三星资格，但撤销不会减少已记录的错误次数。每局达到 3 次错误会失败；每局可花费 1 钻石复活一次，错误次数及计时清零，清除填错的数字，保留其余进度。复活后按新的计时和错误次数评星，未用提示或填格且符合时限时仍可获得三星。
+笔记和撤销本身不影响三星资格，但撤销不会减少已记录的错误次数。
+
+### 什么时候会失败，复活后保留哪些内容
+
+第 7 次填错时本局失败。每局可花 1 颗钻石复活一次。复活会回到原始题面，清除已填数字、笔记和撤销记录，计时、错误次数以及提示和填格的使用次数也会清零。已花费的货币不退回。重新完成后按新成绩评星，仍有机会获得三星。
 
 ### 为什么重玩没有再次获得奖励
 
@@ -36,7 +40,7 @@ SudoPalace 适用于运行 iOS / iPadOS 17.0 及以上系统的 iPhone 和 iPad�
 
 ### 提示和填格有什么区别
 
-“提示”每次消耗 25 金币，会直接填入系统找到的一步并显示说明；棋盘中有错误时会先更正错误。遇到无法由内置基础提示技巧说明的局面时，提示会直接给出某格答案。
+“提示”每次消耗 25 金币，优先纠正错填的数字，否则会填入一步并解释所用技巧。如果现有技巧无法推出下一步，会直接揭示一格的答案并说明。
 
 “填格”每次消耗 1 钻石，把当前选中的可填写格直接填成正确答案。Pro 会员同样支付这些道具费用。
 
@@ -48,7 +52,7 @@ SudoPalace 适用于运行 iOS / iPadOS 17.0 及以上系统的 iPhone 和 iPad�
 
 ### 从哪里学习数独技巧
 
-从首页进入“技巧教程”。8 节课程全部免费，每节包含介绍、分步演示和互动练习，覆盖规则、显性与隐性唯一数、区块排除、数对、X-Wing 和 XY-Wing。学习完成后不发放金币或钻石。
+从首页进入“技巧教程”。11 节免费课程通过分步演示和互动练习讲解规则、显性与隐性唯一数、区块排除、数对、三链数、X-Wing、XY-Wing 和强制链。完成课程不发放金币或钻石。
 
 ## 每日挑战与保存进度
 
@@ -81,13 +85,13 @@ Pro 提供周度、月度、年度订阅和终身一次性购买，可免除全�
 
 ### 如何取消订阅或申请退款
 
-可从“设置”中的会员卡进入会员页，使用“管理订阅”；也可在系统“设置”> Apple 账户 >“订阅”中取消。卸载 App 不会取消订阅，终身一次性购买不自动续费。参见 [Apple 订阅取消说明](https://support.apple.com/zh-cn/118428)。
+在系统“设置”中轻点你的姓名，打开“订阅”，选择 SudoPalace 后点“取消订阅”。卸载 App 不会取消订阅，终身一次性购买不自动续费。参见 [Apple 订阅取消说明](https://support.apple.com/zh-cn/118428)。
 
 退款由 Apple 处理，请参考 [Apple 退款支持](https://support.apple.com/zh-cn/118223)。如只是购买未到账，请先保留 App 并联系支持排查。
 
 ## 语言、外观与问题反馈
 
-在“设置”>“系统”中调整“语言”和“深色模式”。语言可选跟随系统、简体中文或 English，切换后游戏界面立即生效；部分系统界面可能需下次启动后更新。
+在“设置”中调整语言和深色模式。语言可以跟随系统，也可以从 28 种界面语言中手动选择。
 
 反馈问题时，请注明 SudoPalace，并提供 App 版本、设备型号、系统版本、操作步骤及错误信息。游戏问题可补充难度、关卡号、是否每日挑战及截图。购买问题请说明会员或货币商品名称与购买时间，遮挡截图中无关的个人信息，不要发送账户密码或完整付款资料。
 
@@ -95,7 +99,7 @@ Pro 提供周度、月度、年度订阅和终身一次性购买，可免除全�
 - [用户协议](/journal/sudopalace-terms-of-use/)
 
 <!-- en -->
-SudoPalace supports iPhone and iPad running iOS / iPadOS 17.0 or later, with English and Simplified Chinese. Contact [MichaelSilvesterCN+SudoPalace@gmail.com](mailto:MichaelSilvesterCN+SudoPalace@gmail.com) for help.
+SudoPalace supports iPhone and iPad running iOS / iPadOS 17.0 or later, with 28 interface languages. Contact [MichaelSilvesterCN+SudoPalace@gmail.com](mailto:MichaelSilvesterCN+SudoPalace@gmail.com) for help.
 
 ## Levels and stars
 
@@ -107,9 +111,13 @@ From level 11 onward, also unlock the level with diamonds or hold active SudoPal
 
 ### How do I earn three stars
 
-Finish with zero recorded mistakes, no Hint or Fill Cell use, and within the difficulty’s target time: 5 minutes for Easy, 8 for Medium, 13 for Hard, 20 for Expert, and 30 for Master.
+Finish within the target time with at most two mistakes and no use of Hint or Fill Cell. The targets are 5 minutes for Easy, 8 for Medium, 13 for Hard, 20 for Expert, and 30 for Master.
 
-Notes and Undo do not themselves disqualify three stars, but Undo does not reduce recorded mistakes. Three mistakes cause failure. Once per game, spend 1 diamond to revive: this resets mistakes and the timer, clears incorrect entries, and retains other progress. Stars then use the new timer and mistake count. Three stars remain possible if you use no Hint or Fill Cell and finish within the target time.
+Notes and Undo do not affect your eligibility for three stars, but Undo does not reduce your mistake count.
+
+### When does a game end in failure, and what does revival keep?
+
+The seventh mistake ends the attempt. Once per game, you can spend one diamond to revive. This restores the original puzzle, clears your entries, notes, and undo history, and resets the timer and the counts for mistakes, hints, and filled cells. Currency already spent is not refunded. Your new performance determines your stars, so you can still earn three.
 
 ### Why did replaying not award more rewards
 
@@ -121,7 +129,7 @@ Daily Challenge rewards are awarded only on the first clear that day. Replays gi
 
 ### What is the difference between Hint and Fill Cell
 
-Hint costs 25 coins, directly fills a step found by the app, and displays an explanation. It corrects an existing wrong entry first. If the built-in basic hint techniques cannot explain the position, it provides a cell’s answer directly.
+Hint costs 25 coins. It corrects an existing mistake first. Otherwise it fills in one cell and explains the technique used. If the available techniques cannot determine the next move, the game tells you it is revealing an answer directly.
 
 Fill Cell costs 1 diamond and fills the correct answer into the currently selected editable cell. Pro members pay the same tool costs.
 
@@ -133,7 +141,7 @@ With Auto-Remove Notes enabled, a correct entry removes that number from Notes i
 
 ### Where can I learn Sudoku techniques
 
-Open Technique Tutorials from the home screen. All eight lessons are free and include an introduction, step-by-step demonstration, and interactive practice. They cover rules, Naked and Hidden Singles, Locked Candidates, pairs, X-Wing, and XY-Wing. Completing lessons does not award coins or diamonds.
+Open Technique Tutorials from the home screen. All 11 lessons are free and include step-by-step demonstrations and interactive practice. They cover rules, naked and hidden singles, locked candidates, pairs, triples, X-Wing, XY-Wing, and forcing chains. Completing lessons does not award coins or diamonds.
 
 ## Daily Challenge and saved games
 
@@ -166,13 +174,13 @@ Coins and diamonds are consumable purchases. Balances delivered by completed tra
 
 ### How do I cancel a subscription or request a refund
 
-Open the membership page from the membership card in Settings and choose Manage Subscription, or use system Settings > Apple Account > Subscriptions. Deleting the app does not cancel a subscription. Lifetime access does not renew automatically. See [Apple’s cancellation instructions](https://support.apple.com/en-us/118428).
+In the system Settings app, tap your name, open Subscriptions, select SudoPalace, and tap Cancel Subscription. Deleting the app does not cancel a subscription. Lifetime access does not renew automatically. See [Apple’s cancellation instructions](https://support.apple.com/en-us/118428).
 
 Apple handles refunds. See [Apple’s refund support](https://support.apple.com/en-us/118223). For a missing purchase, keep the app installed and contact support to troubleshoot first.
 
 ## Language, appearance, and feedback
 
-Change Language and Dark Mode under Settings > System. Language supports System, 简体中文, and English. The game interface updates immediately; some system interfaces may update after the next launch.
+Change the language and Dark Mode in Settings. You can follow the system language or choose one of 28 interface languages.
 
 When reporting an issue, name SudoPalace and include the app version, device model, operating system version, steps, and error message. For game issues, add the difficulty, level number, whether it was Daily Challenge, and a screenshot. For purchase issues, provide the membership or currency product and purchase time. Redact unrelated personal information and never send account passwords or complete payment details.
 

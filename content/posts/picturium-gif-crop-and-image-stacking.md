@@ -17,7 +17,7 @@ excerptEn: Cropping a GIF in Picturium keeps it moving — smaller picture, same
 
 ## 裁剪：GIF 裁剪后动效完整保留
 
-裁剪工具在图片上框选出保留区域，确认后可以选择覆盖原文件，或导出为新文件。
+用裁剪工具框选要保留的区域。GIF 和 APNG 都可以裁剪。若原格式无法保存动图组合，按提示选择“保存为 GIF”即可保留动画。
 
 对于静态图片，这就是常规裁剪。裁剪 GIF 时，画面会跟着裁剪区域变小，但动效完整保留：帧数、每一帧的播放节奏都和原图一样，裁剪后的文件仍然是一张正常播放的动图，不会卡顿、变速，也不会变成静态图。
 
@@ -35,7 +35,7 @@ excerptEn: Cropping a GIF in Picturium keeps it moving — smaller picture, same
 
 ## 保存与导出
 
-裁剪和叠图完成后，都可以选择“保存”覆盖原文件，或“导出”为新文件、保留原图不变。保存会直接覆盖原文件内容，通常无法撤销；处理重要或唯一的图片前，建议先用“导出”生成一份副本。
+选择“保存为新图片”并使用不同文件名可保留原图。“保存为当前图片”会覆盖原文件，通常无法撤销。免费版的编辑预览和处理结果带水印，处理重要图片前请保留原件。
 
 <!-- en -->
 ## Opening images: drag in, use a button, or open from Finder
@@ -46,7 +46,7 @@ Importing a folder shows a preview first, where you can adjust the order images 
 
 ## Cropping: GIFs keep their motion after a crop
 
-The crop tool lets you draw the area to keep, then either overwrite the original file or export a new one.
+Select the area to keep with the crop tool. You can crop both GIFs and APNGs. If the original format cannot store an animated composition, choose “Save as GIF” when prompted to keep the animation.
 
 For a still image, that's a normal crop. For a GIF, the picture gets smaller but the motion stays whole: the same number of frames, played at the same pace as the source. The cropped file is still a normally playing animation — no stutter, no change in speed, and it never collapses into a still image.
 
@@ -64,4 +64,4 @@ Whenever the result includes animation, save it or export it as a GIF — any ot
 
 ## Saving and exporting
 
-After cropping or stacking, you can either “Save” to overwrite the original file, or “Export” to write a new file and leave the original untouched. Save overwrites the original in place and usually can't be undone, so for an important or irreplaceable image, exporting a copy first is the safer route.
+Choose “Save as New Image” and a different filename to keep the original. “Replace Current Image” overwrites the original file, which usually cannot be undone. Editing previews and processed images in the free version include a watermark, so keep a copy of important originals.

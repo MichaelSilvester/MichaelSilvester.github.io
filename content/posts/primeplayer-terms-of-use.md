@@ -10,7 +10,7 @@ excerptZh: PrimePlayer 用户协议，说明软件许可、内容使用、付费
 excerptEn: The PrimePlayer Terms of Use, covering the software license, media use, paid services, privacy, liability, and dispute resolution.
 ---
 <!-- zh -->
-**最后更新：2026 年 8 月 5 日**
+**最后更新：2026 年 12 月 20 日**
 
 **生效日期：2026 年 8 月 5 日**
 
@@ -32,11 +32,12 @@ PrimePlayer 是一款本地与网络媒体播放器及管理工具。其功能�
 
 - 导入、播放、整理和删除本地视频；
 - 从系统相册选择或导入视频和封面图片；
-- 添加、播放或下载远程媒体 URL；
+- 添加网络视频链接、播放或下载远程媒体，导入和刷新 IPTV 频道列表；
 - 管理文件夹、收藏、播放列表和播放历史；
-- 显示字幕、调整播放速度和使用画中画；
+- 管理和编辑外挂字幕，调整播放速度，使用画中画、AirPlay 或 DLNA 投屏；
 - 截取画面、制作动态 GIF 和导出媒体；
-- 通过同一本地网络中的浏览器导入或导出文件；
+- 通过同一本地网络中的浏览器传输文件，或在附近设备之间迁移数据；
+- 按设置使用 Spotlight、Siri 和快捷指令查找或播放媒体；
 - 使用密码、Face ID 或 Touch ID 保护文件夹或播放列表；
 - 购买和使用 PrimePlayer Pro 功能。
 
@@ -88,7 +89,7 @@ Face ID 和 Touch ID 验证由 iOS 执行。文件夹与播放列表保护属于
 
 ## 6. 网络播放与本地传输
 
-使用远程媒体播放或下载时，本 App 会连接到你提供的 URL 所指定的服务器。目标服务器可能处理你的 IP 地址、请求时间、请求路径以及网络通信所需的其他信息。
+播放或下载远程媒体、导入或刷新 IPTV 订阅、加载频道或台标时，本 App 可能会连接相应的服务器。目标服务器可能处理你的 IP 地址、请求时间、请求路径以及网络通信所需的其他信息。
 
 第三方服务器的内容、安全性、合法性、可用性和数据处理方式由相关服务提供者负责。请只访问你获授权使用且值得信任的网络资源。
 
@@ -102,11 +103,15 @@ HTTP、FTP 等协议可能不提供加密传输。使用未加密协议时，媒
 - 传输完成后关闭传输页面；
 - 确认发送或接收设备由你控制或已经获得适当授权。
 
+投屏前请确认接收设备有权访问相应的媒体、播放地址和字幕。数据迁移可包含受保护的内容、订阅地址及恢复保护所需的密码和提示。请核对所选项目，只向你信任并获准使用的设备发送数据。
+
 网络功能可能使用移动数据或产生运营商费用，相关费用由你承担。
 
 ## 7. 免费功能与 PrimePlayer Pro
 
-本 App 可能同时提供免费功能和付费的 PrimePlayer Pro 功能。会员权益以购买页面、App Store 产品信息以及 App 内的实际说明为准。
+通过“浏览器导入”将视频上传到媒体库可免费使用。添加网络视频链接、导入 IPTV 订阅、浏览器文件传输、数据迁移、AirPlay 或 DLNA 投屏、录制 GIF 和设置文件夹或播放列表保护等功能需要 PrimePlayer Pro。具体权益以购买页面、App Store 产品信息及 App 内说明为准。
+
+Pro 到期后，已添加的网络视频仍可播放或下载。文件夹的密码和生物识别验证会暂停，原有设置保留，续费后自动恢复。已单独设置密码或生物识别保护的播放列表仍会要求验证。
 
 开发者可以依法调整免费和付费功能，但除法律、平台政策、安全问题或不可抗力要求变更外，不会任意剥夺你已购买且仍在有效服务期内的服务。
 
@@ -261,7 +266,7 @@ Apple 并非本协议所约定 App 功能的提供者。除 Apple 条款或适�
 联系邮箱：[MichaelSilvesterCN+PrimePlayer@gmail.com](mailto:MichaelSilvesterCN+PrimePlayer@gmail.com)
 
 <!-- en -->
-**Last Updated: August 5, 2026**
+**Last Updated: December 20, 2026**
 
 **Effective Date: August 5, 2026**
 
@@ -283,11 +288,12 @@ PrimePlayer is a local and network media player and management tool. Its feature
 
 - Importing, playing, organizing, and deleting local videos;
 - Selecting or importing videos and cover images from the Photo Library;
-- Adding, playing, or downloading remote media URLs;
+- Adding network video URLs, playing or downloading remote media, and importing and refreshing IPTV channel lists;
 - Managing folders, favorites, playlists, and playback history;
-- Displaying subtitles, adjusting playback speed, and using Picture in Picture;
+- Managing and editing external subtitles, changing playback speed, using Picture in Picture, and casting via AirPlay or DLNA;
 - Capturing frames, creating animated GIFs, and exporting media;
-- Importing or exporting files through a browser on the same local network;
+- Transferring files through a browser on the same local network or migrating data between nearby devices;
+- Finding or playing media with Spotlight, Siri, and Shortcuts according to your settings;
 - Protecting folders or playlists with a password, Face ID, or Touch ID;
 - Purchasing and using PrimePlayer Pro features.
 
@@ -339,7 +345,7 @@ Face ID and Touch ID authentication are performed by iOS. Folder and playlist pr
 
 ## 6. Network Playback and Local Transfers
 
-When you use remote media playback or downloading, the App connects to the server specified by the URL you provide. The destination server may process your IP address, request time, request path, and other information required for network communication.
+The App may contact the relevant servers when you play or download remote media, import or refresh IPTV subscriptions, or load channels or logos. The destination server may process your IP address, request time, request path, and other information required for network communication.
 
 The relevant service provider is responsible for the content, security, legality, availability, and data practices of a third-party server. Access only trusted network resources that you are authorized to use.
 
@@ -353,11 +359,15 @@ Browser-based importing and exporting temporarily operate a local HTTP service o
 - Close the transfer page when the transfer is complete;
 - Confirm that the sending or receiving device is controlled by you or properly authorized.
 
+Before casting, check that the receiver is authorized to access the media, playback URLs, and subtitles. Data migration may include protected content, subscription URLs, and the passwords and hints needed to restore protection settings. Review your selection and send data only to a trusted device you are authorized to use.
+
 Network features may use mobile data or generate carrier charges. You are responsible for those charges.
 
 ## 7. Free Features and PrimePlayer Pro
 
-The App may provide both free features and paid PrimePlayer Pro features. Membership benefits are determined by the purchase screen, App Store product information, and the actual description in the App.
+You can use Browser Import to upload videos to the media library for free. PrimePlayer Pro is required to add network video URLs, import IPTV subscriptions, use Browser File Transfer or Data Migration, cast via AirPlay or DLNA, record GIFs, or set up folder or playlist protection. See the purchase screen, App Store product information, and in-app descriptions for the full list of benefits.
+
+If Pro expires, you can still play or download network videos you already added. Folder password and biometric checks pause. The settings are retained and checks resume automatically when you renew. Playlists with their own password or biometric protection still require verification.
 
 The Developer may lawfully adjust free and paid features but will not arbitrarily deprive you of services already purchased and still within their valid service period, except where changes are required by law, platform policy, security concerns, or force majeure.
 

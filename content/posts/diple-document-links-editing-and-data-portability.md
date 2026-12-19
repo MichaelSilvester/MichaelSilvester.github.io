@@ -31,7 +31,7 @@ excerptEn: Connect notes with document links, work with tables, formulas, and im
 
 ## 选一款适合内容的字体
 
-在“设置—编辑器—文稿字体”中，可以选择系统字体、圆体、衬线体、等宽体，以及设备上可用的其他字体。字体以自身样式展示，可以先看看正文的感觉，再决定使用哪一款。
+在“设置”中打开“文稿字体”，可预览字体效果。使用 Diple Pro 时，还能选用设备上安装的字体编辑和阅读。
 
 所选字体用于编辑与阅读，也可以延续到 PDF、Word、HTML 和图片导出。代码仍使用等宽字体；PDF 会根据字体授权决定是否嵌入，Word 则由打开文件的设备匹配可用字体。稿纸、主题与字体可以搭配使用，让日记、学习笔记和长篇草稿各有适合的呈现。
 
@@ -43,11 +43,11 @@ excerptEn: Connect notes with document links, work with tables, formulas, and im
 - 想在浏览器中查看内容，可以选择 HTML。
 - 想在另一台设备的 Diple 中继续编辑，可以导出 Diple 文稿，将正文与引用的本地图片、视频一起打包，再在另一台设备上打开导入。
 
-批量导出、整文件夹导出和整册合集导出也可以继续使用，不必逐篇处理。
+可以把单个合集合并成一个文件导出。免费版每月可导出 5 次专业格式，PDF、Word、HTML 和 PNG 图片共用额度。Diple Pro 不限次数，还支持批量导出和整文件夹导出。
 
 ## 给文稿留一份备份，也能直接迁移到新设备
 
-在“工具—数据备份”中，可以把文稿、文件夹、合集与历史版本打包保存，为备份设置密码和提示，再导出到自己选择的位置。恢复时按规则合并内容，遇到不同修改可以保留副本，避免直接替换整座文稿库。
+数据备份和数据迁移均需 Diple Pro。在“工具”>“数据备份”中，可以把文稿、文件夹、合集与历史版本打包保存，。备份可能包含受保护的文稿和密码，建议设置备份密码后再导出。恢复时按规则合并内容，遇到不同修改可以保留副本，避免直接替换整座文稿库。
 
 两台设备都在身边时，可以打开“工具—数据迁移”，连接附近的 Diple，选择全部或部分内容直接传输。文稿中的本地图片、备注和历史版本，以及合集的章节、封面和引用关系，都能随内容一起迁移。数据在设备之间加密传输，无需连接同一个 Wi-Fi，也不占用 iCloud 存储空间；完成前请保持两台设备上的 Diple 都在前台。
 
@@ -82,7 +82,7 @@ When inserting a local image from Photos or Files, crop it, add text, or write a
 
 ## Choose a font that suits your writing
 
-In Settings > Editor > Document Font, choose a system, rounded, serif, or monospaced font, or another font available on your device. Each font appears in its own style so you can preview the feel of the text before choosing.
+Open Document Font in Settings to preview typefaces. With Diple Pro, you can also edit and read using fonts installed on your device.
 
 Your choice applies to editing and reading, and can carry through to PDF, Word, HTML, and image exports. Code stays monospaced. PDF embedding depends on the font’s permissions, while Word uses an available matching font on the device opening the file. Combine fonts with Writing Paper and themes to suit a journal, study notes, or a longer draft.
 
@@ -94,11 +94,11 @@ Alongside Markdown, TXT, Word, and PDF, you can now export HTML, images, and Dip
 - Choose HTML to view the content in a browser.
 - Export a Diple Document to keep editing in Diple on another device. It packages the text with its referenced local images and videos, ready to open and import there.
 
-Batch export, whole-folder export, and whole-Collection export remain available, so you can work with several pieces at once.
+You can combine one Collection into a single file. The free version includes five exports per month across PDF, Word, HTML, and PNG combined. Diple Pro removes this limit and supports batch and whole-folder exports.
 
 ## Keep a backup or transfer to another device
 
-In Tools > Data Backup, package documents, folders, Collections, and Version History, add a password and hint, and export the backup to a location you choose. Restoring merges content according to the restore rules, with copies retained for conflicting edits rather than replacing the entire library.
+Data Backup and Data Migration both require Diple Pro. Open Tools > Data Backup to package documents, folders, Collections, and Version History. Backups may include protected documents and passwords, so set a backup password before exporting. When restoring, you can keep separate copies of conflicting edits.
 
 When both devices are nearby, open Tools > Data Migration, connect to the other Diple, and transfer all or selected content directly. Local images, notes, Version History, and Collection chapters, covers, and references travel with the documents. Transfers are encrypted between devices, require no shared Wi-Fi network, and use no iCloud storage. Keep Diple in the foreground on both devices until the transfer finishes.
 

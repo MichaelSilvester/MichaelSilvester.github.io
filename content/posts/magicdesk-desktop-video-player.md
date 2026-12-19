@@ -33,7 +33,7 @@ MagicDesk 的智能省电设置还能在全屏工作、运行游戏或使用电�
 
 真正让这种用法变得顺手的是全局快捷键。无需先找到 MagicDesk 窗口，就可以暂停或继续播放、切换上一张或下一张壁纸，以及开启或关闭声音。
 
-当视频是桌面的一部分时，这些操作更像是在控制环境，而不是管理另一个应用窗口。工作与观看之间的切换只需一次按键，原本容易打断思路的动作也变得轻巧。
+错过了一段对白，可以按住快退键，看到想重看的位置再松开。想跳过片头时，按住快进键即可。调整时，屏幕上会显示当前播放进度。
 
 ## 一个壁纸软件，也可以是桌面播放器
 
@@ -66,7 +66,7 @@ MagicDesk's smart power saving can also pause moving content automatically while
 
 Global shortcuts are what make this workflow especially convenient. Without finding the MagicDesk window first, you can pause or resume playback, move to the previous or next wallpaper, and turn sound on or off.
 
-When video is part of the desktop, these actions feel less like managing another app and more like controlling the surrounding environment. Moving between work and viewing takes a single keystroke, making an otherwise distracting interaction feel effortless.
+Missed a line of dialogue? Hold the rewind shortcut and release it when you reach the part you want to hear again. Hold fast-forward to skip the opening credits. The current playback position appears on screen as you go.
 
 ## A wallpaper app can be a desktop video player too
 

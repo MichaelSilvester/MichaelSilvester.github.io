@@ -11,12 +11,12 @@ excerptEn: MagicDesk imports images, GIFs, videos, and webpages, then manages de
 <!-- zh -->
 ## 添加壁纸素材
 
-MagicDesk 支持两类添加方式：
+可以直接使用壁纸库中的内置壁纸，也可以添加自己的素材。
 
-- 拖入文件或点击“添加文件”，导入本地图片、GIF 和视频。
+- 拖入素材或点击“添加文件”，导入本地图片、GIF、视频或 HTML 网页。
 - 点击“添加 URL”，添加在线图片、视频或网页。
 
-导入后的内容会进入 MagicDesk 的壁纸库。
+单个 HTML 或 HTM 文件可以直接导入。如果网页引用了本地图片、样式表或脚本，请把 index.html 或 index.htm 放在网页文件夹的根目录，再将整个文件夹导入壁纸库。
 
 ## 整理壁纸库
 
@@ -30,7 +30,7 @@ MagicDesk 支持两类添加方式：
 
 主窗口和菜单栏都可以暂停、继续、切换上一张或下一张壁纸，以及控制声音。动态壁纸也可以暂时停止并在需要时重新开启。
 
-全局快捷键支持暂停或继续、开启或关闭动态壁纸、切换上一张或下一张以及开关声音；这些快捷键可以在设置中修改或停用。
+全局快捷键可以控制播放、切换壁纸和开关声音。播放视频壁纸时，按住快进或快退快捷键可以连续调整进度。你可以在“设置”>“快捷键”中修改或停用这些操作。
 
 ## 启动与智能省电
 
@@ -39,12 +39,12 @@ MagicDesk 可以设置为登录后自动启动。开启智能省电后，应用�
 <!-- en -->
 ## Add wallpaper media
 
-MagicDesk supports two ways to add content:
+Pick a built-in wallpaper from the library or add your own.
 
-- Drag files in or choose “Add Files” to import local images, GIFs, and videos.
+- Drag items in or choose “Add Files” to import local images, GIFs, videos, or HTML webpages.
 - Choose “Add URL” to add an online image, video, or webpage.
 
-Imported items appear in the MagicDesk wallpaper library.
+You can import a standalone HTML or HTM file directly. If the page uses local images, stylesheets, or scripts, put index.html or index.htm at the root of the webpage folder and import the whole folder.
 
 ## Organize the wallpaper library
 
@@ -58,7 +58,7 @@ After selecting an item, preview it and choose a fill, fit, or stretch mode, the
 
 The main window and menu bar can pause or resume playback, move to the previous or next wallpaper, and control sound. Live wallpapers can also be stopped temporarily and enabled again later.
 
-Global shortcuts cover pause or resume, enable or disable live wallpapers, previous or next wallpaper, and sound. These shortcuts can be changed or disabled in Settings.
+Global shortcuts let you control playback, switch wallpapers, and toggle sound. For a video wallpaper, hold the fast-forward or rewind shortcut to move through the video. You can change or disable these shortcuts in Settings > Shortcuts.
 
 ## Launch and smart power saving
 

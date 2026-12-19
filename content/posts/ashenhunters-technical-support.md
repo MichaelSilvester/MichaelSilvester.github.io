@@ -6,8 +6,8 @@ category: support
 featured: false
 titleZh: 烬夜猎人技术支持
 titleEn: Ashen Hunters Technical Support
-excerptZh: 操作与地图解锁、宠物和补给、本地保存、购买与订阅的常见问题。
-excerptEn: Help with controls, map unlocks, pets, supplies, local saves, purchases, and subscriptions.
+excerptZh: 了解地图解锁、远征和无尽试炼的存档、宠物与补给，以及购买和订阅。
+excerptEn: Get help unlocking maps, saving expeditions and Endless Trials, using pets and supplies, and managing purchases and subscriptions.
 ---
 <!-- zh -->
 烬夜猎人适用于运行 iOS / iPadOS 17.0 或更高版本的 iPhone 和 iPad，采用横屏操作。英文名称为 Ashen Hunters。如需帮助，请联系 [MichaelSilvesterCN+AshenHunters@gmail.com](mailto:MichaelSilvesterCN+AshenHunters@gmail.com)，并注明“烬夜猎人”。
@@ -23,6 +23,10 @@ excerptEn: Help with controls, map unlocks, pets, supplies, local saves, purchas
 两名角色、六件基础武器和完整单局免费。六张地图也全部免费，按荒墓庭园 → 血月荆林 → 沉没圣堂 → 熔烬铸堡 → 霜噬山隘 → 永夜王庭的顺序推进。
 
 第一张地图默认开放。开始后续地图的新局前，需要在它之前的所有地图任意难度获胜；界面会提示最早尚未满足的地图。各地图的更高难度也需按通关进度开启。购买会员或内容包不会跳过这些要求。
+
+### 如何开启无尽试炼
+
+先在该地图的任意难度赢得一次普通远征，再在出战准备中选择“无尽试炼”。试炼中击败首领后战斗继续，可获得魂烬，但不会推进普通远征的地图或难度解锁进度。
 
 ### 武器怎样进化
 
@@ -44,9 +48,9 @@ excerptEn: Help with controls, map unlocks, pets, supplies, local saves, purchas
 
 ## 暂停与保存
 
-### 如何保存并继续远征
+### 远征和试炼能分别保存吗
 
-战斗中打开暂停页，可选择“继续远征”，或“保存并返回避难所”。存在未完成存档时，首页会显示“继续远征”。切到后台也会触发暂停与保存，返回后需手动继续。
+可以。普通远征和无尽试炼各保留一局未完成的进度。战斗中打开暂停页，选择“保存并返回避难所”。回到首页后，点“继续远征”或“继续试炼”恢复对应的一局。切到后台也会触发暂停与保存，返回后需手动继续。
 
 请确认保存成功再退出。遇到保存错误时，保留 App 并联系支持，不要立即卸载重装。
 
@@ -99,6 +103,10 @@ Two characters, six base weapons, and a full playable run are free. All six maps
 
 The first map opens immediately. Starting a new run on a later map requires victory on any difficulty in every preceding map. The game identifies the earliest missing prerequisite. Higher difficulties unlock through each map's progression. Memberships and packs do not skip these requirements.
 
+### How do I unlock Endless Trial?
+
+Win a regular expedition on that map at any difficulty, then select Endless Trial during run preparation. The fight continues after you defeat a boss. Trials award Soul Embers but do not unlock new maps or difficulties for regular expeditions.
+
 ### How do weapons evolve
 
 Check evolution recipes in the Codex. Reach weapon level 8, obtain its matching passive at level 3, and survive at least 10 minutes. An eligible evolution can then appear among upgrade choices. Buying a weapon pack grants content access; it does not immediately equip an evolved weapon in a run.
@@ -119,9 +127,9 @@ Buy supplies in run preparation for 1,000 Soul Embers each. Buying increases inv
 
 ## Pausing and saving
 
-### How do I save and continue a run
+### Can I save an expedition and an Endless Trial separately?
 
-Open the pause screen during combat to continue or choose SAVE & RETURN. The home screen shows CONTINUE when an unfinished save exists. Moving the app to the background also pauses and saves the run. Resume manually after returning.
+Yes. Each mode keeps one unfinished run. Pause during combat and choose SAVE & RETURN. Select Resume run or Resume trial on the home screen to return to the corresponding save. Moving the app to the background also pauses and saves the run. Resume manually after returning.
 
 Confirm that saving succeeds before leaving. If you see a save error, keep the app installed and contact support.
 

@@ -10,7 +10,7 @@ excerptZh: 说明栖境如何保存鱼缸资料、使用位置查询天气，以
 excerptEn: How FinNest stores aquarium data, uses location for weather, and reads Apple purchase entitlements.
 ---
 <!-- zh -->
-**最后更新：2026 年 11 月 15 日**
+**最后更新：2026 年 12 月 20 日**
 
 **生效日期：首次公开发行之日**
 
@@ -20,11 +20,13 @@ excerptEn: How FinNest stores aquarium data, uses location for weather, and read
 
 - 栖境无需注册账号。
 - 鱼缸资料和偏好设置保存在设备上。
-- 栖境不会上传鱼缸资料或偏好设置，也不包含广告追踪或使用行为分析。
+- 栖境不向开发者服务器上传鱼缸资料或偏好设置，不包含广告追踪或使用行为分析。
 
 ## 2. 鱼缸资料与设置
 
-鱼缸布局、动物名称和大小、背景及偏好设置保存在设备上。小组件读取设备上与 App 共享的鱼缸布局和天气缓存。
+鱼缸布局、动物名称和大小、背景及偏好设置保存在设备上。小组件读取对应尺寸已保存的布局和设备上的天气缓存。
+
+使用「分享这个鱼缸」时，栖境在本机生成二维码，包含所选尺寸当前的背景、造景、鱼儿种类、名称和大小，包括未保存的修改。二维码不包含位置、天气或购买记录。任何获得二维码的人都可以读取其中的布置信息，请在分享前检查鱼儿名称等内容。通过系统分享时，二维码图片会交给你选择的 App 或接收方。
 
 ## 3. 位置与天气
 
@@ -51,7 +53,7 @@ Apple 处理 App Store 内购及订阅的付款和退款。App 与小组件通�
 如有栖境隐私方面的问题，请发邮件联系 [MichaelSilvesterCN+FinNest@gmail.com](mailto:MichaelSilvesterCN+FinNest@gmail.com)。
 
 <!-- en -->
-**Last Updated: November 15, 2026**
+**Last Updated: December 20, 2026**
 
 **Effective Date: First public release**
 
@@ -61,11 +63,13 @@ This Privacy Policy applies to FinNest and its Home Screen widget.
 
 - FinNest requires no account of its own.
 - Aquarium data and preferences are stored on your device.
-- FinNest does not upload aquarium data or preferences, track users for advertising, or analyze app usage.
+- FinNest does not upload aquarium data or preferences to the developer’s servers, track users for advertising, or analyze app usage.
 
 ## 2. Aquarium Data and Settings
 
-Layouts, animal names and sizes, backgrounds, and preferences are stored on your device. The widget reads the aquarium layout and weather cache shared with the app on your device.
+Layouts, animal names and sizes, backgrounds, and preferences stay on your device. The widget reads the saved layout for its size and the local weather cache.
+
+Share This Aquarium generates a QR code on your device. It includes the chosen size, background, decorations, fish species, names, and sizes, including unsaved edits. It excludes location, weather, and purchase records. Anyone with the code can read the layout data, so check fish names and other details before sharing. When you share the image, the system passes it to the app or recipient you select.
 
 ## 3. Location and Weather
 

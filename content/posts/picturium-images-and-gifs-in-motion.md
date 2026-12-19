@@ -13,7 +13,7 @@ excerptEn: From folder thumbnails and motion-preserving GIF crops to image-on-im
 
 Picturium 首先是一款顺手的 macOS 看图工具，但它不只负责把图片打开。把单张图片拖进窗口、通过按钮选择文件，或直接从 Finder 用 Picturium 打开，都可以立即开始查看；需要浏览一整批素材时，还能一次添加一个或多个文件夹。
 
-文件夹中的图片会以缩略图列在侧栏，可以按名称、修改时间、创建时间、大小和类型排序，也可以只看 GIF。挑素材、找动图、在相邻图片之间切换，都不必反复打开 Finder 和多个窗口。静态图片与 GIF 放在同一个浏览流程里，看到动图时还能直接播放或暂停。
+文件夹中的图片会以缩略图列在侧栏，可以按名称、修改时间、创建时间、大小和类型排序，也可以只看 GIF。浏览 GIF 或 APNG 动图时，按空格键就能暂停或继续播放。想对比两张图片，按 Command-N 新建窗口，再把窗口并排放置。
 
 真正有意思的地方，是找到一张图片之后，可以顺手继续处理，而不用为了一个简单想法切换到更复杂的软件。
 
@@ -43,14 +43,14 @@ Picturium 首先是一款顺手的 macOS 看图工具，但它不只负责把图
 
 Picturium 把这些功能放在一起的意义，并不是把看图工具变成一套庞大的专业软件，而是缩短“看见素材”和“做出结果”之间的距离：浏览文件夹时发现合适的图片，可以立即裁剪；看到一个 GIF 中有趣的局部，可以保留动效截出来；想到两个动图放在一起会很好玩，也可以直接拖到画布上试一试。
 
-完成后，可以选择“保存”覆盖原文件，也可以“导出”为新文件、保留原图。保存通常无法撤销，因此处理重要或唯一的素材时，先导出一份副本会更安心。
+处理重要的图片时，建议选择“保存为新图片”，保留原图。选择“保存为当前图片”会覆盖原文件，通常无法撤销。免费版的编辑预览和处理结果带水印，详见[会员与购买说明](/journal/picturium-technical-support/)。
 
 <!-- en -->
 ## Viewing is only the beginning
 
 Picturium starts as a convenient image viewer for macOS, but it does more than open a picture. Drag a file into the window, choose one with the Open button, or open it directly from Finder. When you need to browse a larger collection, add one or more folders at once.
 
-Images from those folders appear as thumbnails in the sidebar. Sort them by name, modification date, creation date, size, or kind, or filter the list down to GIFs. Finding an animation, choosing source material, and moving between nearby images no longer requires repeated trips through Finder and a pile of separate windows. Still images and GIFs share the same browsing flow, with direct play and pause controls whenever an animation appears.
+The sidebar shows folder thumbnails. Sort by name, modification date, creation date, size, or kind, or filter the list to GIFs. Press Space to pause or resume a GIF or APNG. To compare two images, press Command-N to open another window and place them side by side.
 
 The more interesting part begins after you find an image: you can continue working with it immediately instead of moving a simple idea into a much heavier editor.
 
@@ -80,4 +80,4 @@ Elements are not permanently fixed the moment they are added. Select each one in
 
 Putting these features together is not about turning an image viewer into a huge professional suite. It is about shortening the distance between seeing useful source material and making something from it. Find the right picture while browsing a folder and crop it immediately. Notice a funny moment inside a GIF and keep that moving fragment. Wonder what two animations would look like together and drag them onto the same canvas to find out.
 
-When the result is ready, choose Save to replace the original or Export to create a new file and leave the source untouched. Saving over a file usually cannot be undone, so exporting a copy first is the safer choice for anything important or irreplaceable.
+Choose “Save as New Image” to keep the original. “Replace Current Image” overwrites it, which usually cannot be undone. Free editing previews and processed images include a watermark. See [membership and purchase help](/journal/picturium-technical-support/?lang=en).

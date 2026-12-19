@@ -10,7 +10,7 @@ excerptZh: 说明 MagicDesk 如何在 Mac 本地处理壁纸素材、设置与�
 excerptEn: How MagicDesk handles wallpaper media, settings, and permissions locally on your Mac, together with remote content, diagnostic logs, App Store purchases, retention, and user choices.
 ---
 <!-- zh -->
-**最后更新：2026 年 8 月 5 日**
+**最后更新：2026 年 12 月 20 日**
 
 **生效日期：2026 年 8 月 5 日**
 
@@ -26,13 +26,13 @@ MagicDesk 的设计与数据处理方式如下：
 - 不包含开发者集成的广告或第三方行为分析 SDK；
 - 不会将你的本地壁纸库、列表或显示器分配上传到开发者服务器；
 - 主要在你的 Mac 本地处理素材、缩略图、网页缓存、设置和购买权益状态；
-- 只有在你主动添加或播放远程内容、打开第三方网站、购买或恢复购买等功能时，才会连接相应的网络服务。
+- 添加或播放远程内容、加载网页引用的在线资源、打开第三方网站、购买或恢复购买时，可能会连接相应的网络服务。
 
 ## 2. 本 App 在本地处理的信息
 
 为了提供壁纸管理和播放功能，本 App 可能在你的 Mac 上处理并保存：
 
-- 你主动导入的图片、GIF 和视频文件；
+- 你选择导入的图片、GIF、视频、HTML 文件或网页文件夹及其中的资源；
 - 你添加的远程图片、视频或网页 URL；
 - 文件名、网页标题、素材类型、标签、收藏状态、排序和最近使用时间；
 - 素材缩略图、下载文件、网页封面和网页缓存；
@@ -45,7 +45,7 @@ MagicDesk 的设计与数据处理方式如下：
 
 ## 3. 文件访问与本地缓存
 
-当你点击“添加文件”或将文件拖入本 App 时，macOS 会让你选择要使用的文件。本 App 的沙盒权限仅允许读取你主动选择的文件，并可能创建安全范围书签，以便之后继续访问该文件。
+通过“添加文件”或拖放导入时，本 App 可读取你选择的文件或文件夹，并可能创建安全范围书签，以便之后继续访问。导入单个本地网页文件时，只会复制该文件。选择网页文件夹时，本 App 会将整个文件夹复制到本地缓存，请先移出与网页无关的文件。
 
 为了稳定播放、生成缩略图或保留远程内容，本 App 可能会把文件副本、下载内容、缩略图或网页归档保存在其应用支持目录中。删除素材时，本 App 会在不再被其他素材使用的情况下清理对应缓存。
 
@@ -68,7 +68,7 @@ MagicDesk 的设计与数据处理方式如下：
 
 网页壁纸使用 macOS WebKit 加载。网页可能运行脚本、播放媒体、使用 Cookie 或本地网页存储，并向其自身或第三方域名发送请求，就像在浏览器中访问该网页一样。
 
-添加网页前，本 App 会加载页面以生成标题、封面和网页归档。网络可用时，网页壁纸优先显示远程页面；网络不可用时，可能使用已保存的网页缓存。
+本地网页从缓存中的文件加载。通过 URL 添加在线网页时，本 App 会加载页面以生成标题、封面和网页归档，离线时可能使用已保存的缓存。两种网页在加载或显示时都可能向外部服务器请求页面所引用的在线资源。
 
 请查看相关网站的隐私政策和使用条款。本 App 不对第三方网页的数据处理、安全性或持续可用性负责。
 
@@ -169,7 +169,7 @@ MagicDesk 当前可能提供“永久移除水印”的一次性非消耗型 App
 关联文档：[MagicDesk 用户协议](/journal/magicdesk-terms-of-use/)
 
 <!-- en -->
-**Last Updated: August 5, 2026**
+**Last Updated: December 20, 2026**
 
 **Effective Date: August 5, 2026**
 
@@ -185,13 +185,13 @@ MagicDesk is designed and handles data as follows:
 - Does not include developer-integrated advertising or third-party behavioral analytics SDKs;
 - Does not upload your local wallpaper library, lists, or display assignments to a developer server;
 - Primarily processes media, thumbnails, webpage caches, settings, and purchase-entitlement state locally on your Mac; and
-- Connects to relevant network services only when you choose to add or play remote content, open a third-party website, make a purchase, or restore a purchase.
+- May connect to network services when you add or play remote content, load online resources referenced by a webpage, open a third-party website, or make or restore a purchase.
 
 ## 2. Information Processed Locally
 
 To provide wallpaper management and playback, the App may process and store the following on your Mac:
 
-- Image, GIF, and video files you choose to import;
+- Images, GIFs, videos, HTML files, or webpage folders and their contents that you choose to import;
 - Remote image, video, or webpage URLs you add;
 - File names, webpage titles, media types, tags, favorite status, ordering, and last-used times;
 - Media thumbnails, downloaded files, webpage cover images, and webpage caches;
@@ -204,7 +204,7 @@ This data is used to display your library, restore wallpapers, and preserve your
 
 ## 3. File Access and Local Caches
 
-When you choose “Add Files” or drag files into the App, macOS lets you select the files you want to use. The App’s sandbox permission allows read-only access to files you select and may create security-scoped bookmarks so it can access them again later.
+When you choose “Add Files” or drag items into the App, the App can read the files or folders you select and may create security-scoped bookmarks for later access. Importing a single local webpage copies only that file. Selecting a webpage folder copies the entire folder to the local cache. Remove unrelated files before importing a folder.
 
 For reliable playback, thumbnail generation, or remote-content retention, the App may save file copies, downloads, thumbnails, or webpage archives in its Application Support directory. When you delete an item, the App removes its cache when that cache is no longer used by another item.
 
@@ -227,7 +227,7 @@ The App permits HTTP links. HTTP does not encrypt transmission, so other parties
 
 Webpage wallpapers are loaded with macOS WebKit. A webpage may run scripts, play media, use cookies or local web storage, and send requests to its own or third-party domains, as it would when visited in a browser.
 
-Before adding a webpage, the App loads it to generate a title, cover image, and web archive. When the network is available, a webpage wallpaper prefers the remote page; when offline, it may use the saved webpage cache.
+Local webpages load from cached files. When you add an online webpage by URL, the App loads it to generate a title, cover image, and web archive. It may use the saved cache when offline. Both local and online webpages may request resources from external servers as they load or while they are displayed.
 
 Review the relevant website’s privacy policy and terms. The App is not responsible for a third-party webpage’s data practices, security, or continued availability.
 

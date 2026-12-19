@@ -13,9 +13,9 @@ excerptEn: Beyond import, organization, and playback gestures, PrimePlayer adds 
 
 ## 更多格式与字幕
 
-PrimePlayer 支持 MP4、MOV、M4V、MKV、AVI、FLV、WebM、RM/RMVB、WMV、TS/M2TS 等常见格式，以及 AV1、H.264、H.265/HEVC、VP9 等常见编码。也可以导入 ISO/IMG 镜像和 BDMV、VIDEO_TS、DVDMEDIA 目录，播放其中的主视频。
+PrimePlayer 支持 MP4、MOV、M4V、MKV、AVI、FLV、WebM、RM/RMVB、WMV、TS/M2TS 等常见格式，以及 AV1、H.264、H.265/HEVC、VP9 等常见编码。也可以导入 ISO 镜像和 BDMV、VIDEO_TS、DVDMEDIA 目录，播放其中的主视频。
 
-播放时可以切换音轨，添加并切换 SRT、ASS/SSA、VTT、SUB/IDX 等外挂字幕，并调整字幕时间延迟。
+播放时可以切换音轨，添加并切换 SRT、ASS/SSA、VTT、SUB/IDX 等外挂字幕，并调整字幕时间延迟。在“外挂字幕”>“编辑字幕”中，可以重命名或移除已添加的字幕，还能修改可读取的字幕文本。
 
 ## 更顺手的播放
 
@@ -28,9 +28,11 @@ PrimePlayer 支持 MP4、MOV、M4V、MKV、AVI、FLV、WebM、RM/RMVB、WMV、TS
 
 ## DLNA 投屏
 
-除了隔空播放（AirPlay），现在也可以通过 DLNA 把兼容的视频投放到同一 Wi-Fi 下的智能电视、电视盒子或投影仪上观看。连接过的设备会被保存，下次可以快速重新连接。
+PrimePlayer Pro 支持隔空播放（AirPlay），也可以通过 DLNA 把兼容的视频投放到同一 Wi-Fi 下的智能电视、电视盒子或投影仪上观看。连接过的设备会被保存，下次可以快速重新连接。
 
 投屏本地视频时，视频由手机实时传给投屏设备，需要保持 PrimePlayer 处于前台，否则投屏会中断。
+
+支持外挂字幕的 DLNA 设备可以显示一条 SRT 或 VTT 字幕。请在开始投屏前开启字幕并调整好延迟。AirPlay 不会传送外挂字幕。
 
 ## 网络视频离线观看
 
@@ -64,6 +66,8 @@ PrimePlayer 支持 MP4、MOV、M4V、MKV、AVI、FLV、WebM、RM/RMVB、WMV、TS
 
 文件夹、播放列表和收藏可以使用密码、面容或指纹保护。在“设置—播放列表”中开启“自动加密列表”后，包含加密文件夹视频的播放列表和收藏也会自动受到保护。
 
+Pro 到期后，文件夹验证暂停，续费后按原设置恢复。单独为播放列表设置的验证仍然生效。
+
 受保护文件夹中的视频不会出现在播放记录中，也不会出现在主屏幕的“继续播放”入口里。
 
 ## 媒体库迁移
@@ -80,7 +84,7 @@ PrimePlayer 提供多款主题，从保留系统原生外观的经典主题，�
 
 通过 Siri 和快捷指令可以继续播放、按名称播放视频，或打开文件夹与播放列表。按名称访问需要在设置中开启“Siri 媒体内容访问”，关闭时仍可使用“继续播放”。
 
-开启“在 Spotlight 中显示”后，媒体库中的视频、文件夹和播放列表可以在系统 Spotlight 搜索中找到。加密的文件夹（包括其中的视频）和播放列表不会被 Siri 识别，也不会出现在搜索结果里。
+开启“在 Spotlight 中显示”后，可以用系统搜索查找视频、文件夹和播放列表。受保护的文件夹及其中的视频、受保护的播放列表、IPTV 订阅列表和频道不会出现在 Spotlight 或 Siri 的搜索结果中。
 
 ## 32 种界面语言
 
@@ -93,9 +97,9 @@ Since [Video import and media organization in PrimePlayer](/journal/primeplayer-
 
 ## More formats and subtitles
 
-PrimePlayer plays common formats including MP4, MOV, M4V, MKV, AVI, FLV, WebM, RM/RMVB, WMV, and TS/M2TS, with support for codecs such as AV1, H.264, H.265/HEVC, and VP9. You can also import ISO/IMG images and BDMV, VIDEO_TS, or DVDMEDIA folders to play the main video.
+PrimePlayer plays common formats including MP4, MOV, M4V, MKV, AVI, FLV, WebM, RM/RMVB, WMV, and TS/M2TS, with support for codecs such as AV1, H.264, H.265/HEVC, and VP9. You can also import ISO images and BDMV, VIDEO_TS, or DVDMEDIA folders to play the main video.
 
-During playback, you can switch audio tracks, add and switch between external subtitles such as SRT, ASS/SSA, VTT, and SUB/IDX, and adjust subtitle timing.
+During playback, you can switch audio tracks, add and switch between external subtitles such as SRT, ASS/SSA, VTT, and SUB/IDX, and adjust subtitle timing. In External Subtitles > Edit Subtitles, rename or remove a track, or edit the text of a readable subtitle file.
 
 ## Smoother playback
 
@@ -108,9 +112,11 @@ During playback, you can switch audio tracks, add and switch between external su
 
 ## DLNA casting
 
-Alongside AirPlay, you can now use DLNA to watch compatible videos on smart TVs, TV boxes, and projectors on the same Wi-Fi network. Devices you have connected to are saved, so you can reconnect quickly next time.
+With PrimePlayer Pro, you can use AirPlay or DLNA to watch compatible videos on smart TVs, TV boxes, and projectors on the same Wi-Fi network. Devices you have connected to are saved, so you can reconnect quickly next time.
 
 When casting a local video, your phone streams it to the receiving device in real time, so keep PrimePlayer in the foreground or casting will stop.
+
+DLNA devices that support external subtitles can display one SRT or VTT track. Enable subtitles and adjust their timing before casting. AirPlay does not send external subtitles.
 
 ## Offline viewing for online video
 
@@ -144,6 +150,8 @@ When selecting multiple items, you can include folders to add all of their video
 
 Folders, playlists, and Favorites can be protected with a password, Face ID, or Touch ID. Turn on “Automatically Encrypt Playlists” in Settings > Playlists, and playlists and Favorites containing videos from protected folders are protected automatically.
 
+Folder checks pause when Pro expires and resume with the same settings when you renew. Protection set separately on a playlist stays active.
+
 Videos in protected folders stay out of playback history and the Continue Playing shortcut on the Home Screen.
 
 ## Media library migration
@@ -160,7 +168,7 @@ PrimePlayer offers a range of themes, from a Classic theme that keeps the native
 
 Use Siri and Shortcuts to resume playback, play videos by name, or open folders and playlists. Accessing media by name requires turning on “Siri Media Content Access” in Settings; “Continue Playing” works even when it is off.
 
-Turn on “Show in Spotlight” to find videos, folders, and playlists from your library in Spotlight system search. Encrypted folders, including the videos in them, and encrypted playlists are never recognized by Siri and never appear in search results.
+Turn on “Show in Spotlight” to find videos, folders, and playlists in system search. Spotlight and Siri exclude protected folders, videos in those folders, protected playlists, IPTV subscription lists, and IPTV channels from search results.
 
 ## 32 interface languages
 

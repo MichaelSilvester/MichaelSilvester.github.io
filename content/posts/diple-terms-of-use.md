@@ -10,7 +10,7 @@ excerptZh: Diple 用户协议，说明软件许可、用户内容、订阅与一
 excerptEn: The Diple Terms of Use, covering the software license, user content, subscriptions and one-time purchases, privacy, liability, and dispute resolution.
 ---
 <!-- zh -->
-**最后更新：2026 年 9 月 26 日**
+**最后更新：2026 年 12 月 20 日**
 
 **生效日期：2026 年 9 月 26 日**
 
@@ -32,18 +32,18 @@ Diple 是一款适用于 iPhone 和 iPad 的 Markdown 与纯文本文稿编辑�
 
 - 创建、编辑和管理 Markdown 与纯文本文稿；
 - 使用格式工具栏插入标题、加粗、斜体、行内代码、代码块（支持语法高亮）、引用、无序/有序/任务列表、链接、图片、删除线、分隔线和表格；
-- 在沉浸式、实时预览、纯预览和源码等多种显示模式之间切换；
+- 在实时、沉浸、预览和源码模式之间切换；
 - 使用文档结构大纲快速跳转到各级标题；
 - 使用语音转文字输入内容，并通过版本历史查看、比较或找回修改；
-- 使用文件夹整理文稿，创建多级嵌套文件夹；
+- 使用多级文件夹、标签和合集整理文稿，通过动态流浏览文稿；
 - 按自定义顺序、名称、修改时间或创建时间整理文稿和文件夹，并将项目移到顶部；
 - 查看最近打开和编辑的文稿；
 - 为文稿添加私密备注；
 - 将文稿加入或引用到合集，设置封面、章节、编号和阅读顺序，并连续阅读合集内容；
 - 将文稿和文件夹加入废纸篓并在到期前恢复，或按设置直接永久删除文稿；
-- 使用密码、Face ID 或 Touch ID 保护文件夹；
-- 对包含加密文件夹项目的废纸篓启用生物识别保护；
-- 将文稿或合集导出为 Markdown、TXT、Word 或 PDF，或通过系统分享发送给其他 App；
+- 使用密码、Face ID 或 Touch ID 保护文件夹和合集，通过“记录保护”控制对废纸篓和浏览记录的访问；
+- 通过“文件”或浏览器导入文稿，导出或分享文稿与合集，备份、恢复或迁移数据；
+- 按设置使用 Spotlight、Siri 和快捷指令查找或打开文稿与合集；
 - 自定义主题、稿纸、App 图标、字体、字号、语言和保存方式；
 - 购买和使用 Diple Pro 功能。
 
@@ -63,7 +63,7 @@ Diple 是一款适用于 iPhone 和 iPad 的 Markdown 与纯文本文稿编辑�
 
 ## 4. 用户内容与可接受使用
 
-对于你在本 App 中创建、编辑或导入的 Markdown、纯文本文稿及相关图片等内容（以下简称“用户内容”），你保留依法享有的任何权利。使用本 App 不会将该内容的所有权转让给开发者。
+对于你在本 App 中创建、编辑或导入的 Markdown、纯文本文稿及相关图片、视频等内容（以下简称“用户内容”），你保留依法享有的任何权利。使用本 App 不会将该内容的所有权转让给开发者。
 
 你有责任确保自己有权创建、存储、编辑、导出或分享相关内容。
 
@@ -78,33 +78,39 @@ Diple 是一款适用于 iPhone 和 iPad 的 Markdown 与纯文本文稿编辑�
 
 ## 5. 本地数据、备份与访问保护
 
-Diple 的文稿、文件夹、合集、封面、稿纸、备注、版本历史、阅读记录和设置完全存储在你的设备本地，本 App 不提供 iCloud 或其他云同步服务。
+Diple 的文稿、文件夹、合集、标签、封面、稿纸、备注、版本历史、阅读记录和设置主要存储在你的设备本地，本 App 不提供 iCloud 或其他云同步服务。
 
-你有责任根据内容的重要程度，通过导出或系统分享等方式进行适当备份。设备损坏、存储空间不足、系统故障、用户误操作、App 被移除或操作系统清理都可能造成本地数据丢失。
+你有责任根据内容的重要程度，通过数据备份、导出或系统分享等方式进行适当备份。设备损坏、存储空间不足、系统故障、用户误操作、App 被移除或操作系统清理都可能造成本地数据丢失。
+
+备份和迁移可能包含受保护的文稿、历史版本、密码和提示。你可以为备份另设密码，忘记后将无法恢复该备份。请妥善保管备份文件，使用浏览器传输或附近设备迁移时，请先确认网络和接收设备可信。
 
 加入废纸篓的文稿和文件夹通常会保留约一个月后自动清除，请及时恢复需要保留的内容。你也可以选择直接永久删除文稿；直接删除的文稿不会进入废纸篓，且无法从废纸篓恢复。
 
-文件夹保护密码存储在 iOS 钥匙串中。如果你忘记密码，开发者通常无法帮助恢复。请妥善保管密码，不要在密码提示中包含敏感个人信息。
+文件夹和合集的保护密码存储在 iOS 钥匙串中。如果你忘记密码，开发者通常无法帮助恢复。请妥善保管密码，不要在密码提示中包含敏感个人信息。
 
-Face ID 和 Touch ID 验证由 iOS 执行。文件夹保护和废纸篓加密属于 App 内访问控制措施，不能替代设备密码、系统数据保护、可靠备份或专业加密，也无法保证在任何情况下都绝对安全。
+Face ID 和 Touch ID 验证由 iOS 执行。文件夹保护、合集保护和记录保护属于 App 内访问控制措施，不能替代设备密码、系统数据保护、可靠备份或专业加密，也无法保证在任何情况下都绝对安全。
 
 ## 6. 免费功能与 Diple Pro
 
-本 App 的免费版本最多支持创建 2 个文件夹。
+免费版的文稿、文件夹及嵌套文件夹不限数量，可创建最多 5 个合集，也可隐藏合集文件夹或将单个合集导出为一份文档。
+
+免费版每个自然月有 5 次专业导出额度，PDF、Word、HTML 和 PNG 图片共用，导出成功才计次。导出单个合集为上述格式也计入额度。Markdown 和 TXT 导出不限次数。
 
 Diple Pro 是本 App 提供的付费订阅或一次性购买服务，解锁的功能可能包括：
 
-- 创建不限数量的文件夹和嵌套文件夹；
-- 使用整册合集导出、隐藏合集文件夹等合集进阶功能；
-- 无限使用 PDF、Word 等专业导出，并进行批量或整文件夹导出；
-- 使用更多主题、稿纸和 App 图标；
+- 创建不限数量的合集；
+- 不限次数导出 PDF、Word、HTML 和 PNG 图片，批量导出文稿或导出整个文件夹；
+- 备份、恢复文稿库，或在附近设备之间迁移数据；
+- 使用更多主题、稿纸、App 图标和设备上已安装的文稿字体；
 - 保留更多历史版本并锁定重要记录；
-- 使用密码、Face ID 或 Touch ID 保护文件夹；
+- 使用密码、Face ID 或 Touch ID 保护文件夹和合集，开启记录保护；
 - 获得未来更新中的 Pro 功能。
 
 会员权益以购买页面、App Store 产品信息以及 App 内的实际说明为准。
 
-如果你的会员资格取消或到期，此前创建的内容仍会保留，你可以继续查看、编辑或删除，但在恢复会员之前可能无法新建更多文件夹，也无法继续使用仅限 Pro 的合集、导出、个性化和访问保护功能。你此前已经设置的文件夹保护仍可正常解锁或移除，不会导致内容被锁定而无法访问。
+Pro 到期后，原有文稿和合集会保留，仍可查看、编辑或删除。新建合集和专业导出适用免费版额度。数据备份、恢复和迁移等 Pro 功能需在会员有效期内使用。
+
+文件夹和合集的密码及生物识别验证会在 Pro 到期后暂停。原有保护设置会保留，可以移除，续费后未移除的设置会自动恢复生效。已开启的记录保护仍然生效。
 
 开发者可以依法调整免费和付费功能，但除法律、平台政策、安全问题或不可抗力要求变更外，不会任意剥夺你已购买且仍在有效服务期内的服务。
 
@@ -255,7 +261,7 @@ Apple 并非本协议所约定 App 功能的提供者。除 Apple 条款或适�
 联系邮箱：[MichaelSilvesterCN+Diple@gmail.com](mailto:MichaelSilvesterCN+Diple@gmail.com)
 
 <!-- en -->
-**Last Updated: September 26, 2026**
+**Last Updated: December 20, 2026**
 
 **Effective Date: September 26, 2026**
 
@@ -277,18 +283,18 @@ Diple is a Markdown and plain-text document editing and management tool for iPho
 
 - Creating, editing, and managing Markdown and plain-text documents;
 - Using the formatting toolbar to insert headings, bold, italic, inline code, code blocks with syntax highlighting, quotes, unordered/ordered/task lists, links, images, strikethrough, horizontal rules, and tables;
-- Switching between immersive, live preview, preview-only, and source display modes;
+- Switching between Live, Immersive, Preview, and Source modes;
 - Using a document outline to jump quickly to headings;
 - Using Speech to Text for input and Version History to review, compare, or restore edits;
-- Organizing documents with folders, including nested folders;
+- Organizing documents with nested folders, tags, and Collections, and browsing them in the Feed;
 - Organizing documents and folders by custom order, name, modification time, or creation time, and moving items to the top;
 - Viewing recently opened and edited documents;
 - Adding private notes to documents;
 - Adding or referencing documents in Collections, setting covers, chapters, numbering, and reading order, and reading continuously across a Collection;
 - Moving documents and folders to Trash and restoring them before they expire, or permanently deleting documents according to your settings;
-- Protecting folders with a password, Face ID, or Touch ID;
-- Using biometric protection for Trash when it contains items from encrypted folders;
-- Exporting documents or Collections as Markdown, TXT, Word, or PDF, or sharing them with other apps through the system share sheet;
+- Protecting folders and Collections with a password, Face ID, or Touch ID, and using Record Protection to control access to Trash and Browsing History;
+- Importing documents from Files or a browser, exporting or sharing documents and Collections, and backing up, restoring, or migrating data;
+- Finding or opening documents and Collections with Spotlight, Siri, and Shortcuts according to your settings;
 - Customizing themes, Writing Paper, app icons, font, font size, language, and save mode;
 - Purchasing and using Diple Pro features.
 
@@ -308,7 +314,7 @@ Except where expressly permitted by applicable law, you may not:
 
 ## 4. User Content and Acceptable Use
 
-You retain any rights you lawfully hold in Markdown documents, plain-text documents, related images, and other content you create, edit, or import in the App (“User Content”). Using the App does not transfer ownership of that content to the Developer.
+You retain any rights you lawfully hold in Markdown documents, plain-text documents, related images and videos, and other content you create, edit, or import in the App (“User Content”). Using the App does not transfer ownership of that content to the Developer.
 
 You are responsible for ensuring that you have the right to create, store, edit, export, or share relevant content.
 
@@ -323,33 +329,39 @@ You are responsible under applicable law for disputes arising from User Content 
 
 ## 5. Local Data, Backups, and Access Protection
 
-Diple documents, folders, Collections, covers, Writing Paper, notes, version history, reading records, and settings are stored entirely on your device. The App does not provide iCloud or other cloud synchronization services.
+Diple documents, folders, Collections, tags, covers, Writing Paper, notes, version history, reading records, and settings are stored primarily on your device. The App does not provide iCloud or other cloud synchronization services.
 
-You are responsible for making appropriate backups, such as by exporting or using system sharing, based on the importance of your content. Device damage, insufficient storage, system failures, user error, App removal, or operating-system cleanup may result in the loss of local data.
+You are responsible for making appropriate backups, such as by using Data Backup, exporting, or using system sharing, based on the importance of your content. Device damage, insufficient storage, system failures, user error, App removal, or operating-system cleanup may result in the loss of local data.
+
+Backups and transfers to nearby devices may include protected documents, version history, passwords, and hints. You can set a separate backup password. If you forget it, you cannot restore that backup. Keep backup files safe and check that you trust the network and receiving device before a browser transfer or migration.
 
 Documents and folders moved to Trash are generally retained for approximately one month before being automatically removed. Restore any content you want to keep before it expires. You may also choose to delete documents immediately; documents deleted this way do not enter Trash and cannot be restored from it.
 
-Folder-protection passwords are stored in the iOS Keychain. If you forget a password, the Developer will generally be unable to recover it. Keep passwords secure and do not include sensitive personal information in password hints.
+Passwords for folders and Collections are stored in the iOS Keychain. If you forget a password, the Developer will generally be unable to recover it. Keep passwords secure and do not include sensitive personal information in password hints.
 
-Face ID and Touch ID authentication are performed by iOS. Folder protection and protected Trash are in-app access-control measures. They are not substitutes for a device passcode, system data protection, reliable backups, or professional encryption, and they cannot guarantee absolute security in every circumstance.
+Face ID and Touch ID authentication are performed by iOS. Folder protection, Collection protection, and Record Protection are in-app access-control measures. They are not substitutes for a device passcode, system data protection, reliable backups, or professional encryption, and they cannot guarantee absolute security in every circumstance.
 
 ## 6. Free Features and Diple Pro
 
-The free version of the App supports creating up to 2 folders.
+The free version allows unlimited documents, folders, and nested folders, and up to five Collections. You can hide Collection folders and export a single Collection as one file.
+
+The free version includes five successful exports per calendar month across PDF, Word, HTML, and PNG combined. Collection exports in those formats count toward the same allowance. Markdown and TXT exports are unlimited.
 
 Diple Pro is a paid subscription or one-time purchase offered by the App. Features it may unlock include:
 
-- Creating an unlimited number of folders and nested folders;
-- Using advanced Collection features such as whole-Collection export and hiding Collection folders;
-- Unlimited professional PDF and Word export, including batch and whole-folder export;
-- Using additional themes, Writing Paper, and app icons;
+- Creating unlimited Collections;
+- Exporting to PDF, Word, HTML, and PNG without a monthly limit, including batch and whole-folder exports;
+- Backing up and restoring the library or migrating data between nearby devices;
+- Using additional themes, Writing Paper, app icons, and document fonts installed on your device;
 - Keeping more Version History and locking important entries;
-- Protecting folders with a password, Face ID, or Touch ID;
+- Protecting folders and Collections with a password, Face ID, or Touch ID, and enabling Record Protection;
 - Access to Pro features in future updates.
 
 Membership benefits are determined by the purchase screen, App Store product information, and the actual description in the App.
 
-If your membership is canceled or expires, content you already created remains available and you can continue to view, edit, or delete it, but you may be unable to create additional folders or continue using Collection, export, personalization, and access-protection features that require Pro until membership is restored. Folder protection you previously set up can still be unlocked or removed; it will not lock you out of your content.
+If Pro expires, you can still view, edit, or delete existing documents and Collections. Free limits apply to new Collections and professional exports. Backups, restores, and migration require an active Pro membership.
+
+Password and biometric checks for folders and Collections pause when Pro expires. You can remove the saved protection settings. Any settings you keep take effect again automatically when you renew. Record Protection stays active if you already enabled it.
 
 The Developer may lawfully adjust free and paid features but will not arbitrarily deprive you of services already purchased and still within their valid service period, except where changes are required by law, platform policy, security concerns, or force majeure.
 

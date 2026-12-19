@@ -23,7 +23,7 @@ Diple 新增了语音转文字和版本历史：想法可以直接说出来，�
 
 如果只想找回其中一段，选中需要的内容，再切到“完整内容”预览整篇文稿的结果，确认后应用即可。未选中的部分仍保留当前内容，不必为了恢复一句话把整篇文章退回旧版本。想留一份文字备用，也可以使用“复制全文”。
 
-自动保存会把密集修改归为一组，不会每打一个字就生成一条记录。在自动保存模式下，如果希望接下来的修改单独成组，可以使用“保存版本”。重要的历史记录可以“锁定”，避免被自动清理；如果手动删除记录，当前文稿不会受影响，但以后就无法再通过那条记录找回内容了。
+自动保存会把密集修改归为一组。使用 Diple Pro 时，可以在“设置”>“数据安全”中开启“版本保存按钮”，点“保存版本”后，接下来的修改会单独成组。Pro 用户还可以锁定重要版本，避免被自动清理。手动删除历史记录不会改变当前文稿，但以后无法再从那条记录恢复内容。
 
 接下来我们还准备为 Diple 做更炫酷的页面效果和交互，让阅读和编辑都更有意思。敬请期待。
 
@@ -42,6 +42,6 @@ Sometimes you delete a paragraph, then realize you preferred the original. Open 
 
 If you only want one passage back, select it and switch to “Full Text” to preview the whole document before applying the change. Everything you leave unselected stays as it is, so recovering a sentence does not mean rolling back the entire document. You can also use “Copy All” to keep a separate text copy.
 
-Automatic saving groups closely spaced edits rather than creating an entry for every keystroke. While automatic saving is on, use “Save Version” if you want your next edits in a separate group. You can “Lock” an important history entry to protect it from automatic cleanup. Manually deleting an entry leaves the current document untouched, but you will no longer be able to restore content from that entry.
+Automatic saving groups closely spaced edits. With Diple Pro, enable the version button in Settings > Data Security and tap “Save Version” to start a new group for subsequent edits. Pro also lets you lock important versions to keep them from automatic cleanup. Manually deleting an entry leaves your current document untouched, but you can no longer restore content from that entry.
 
 Next, we’re preparing more striking page effects and interactions for Diple to make reading and editing even more engaging. Stay tuned.

@@ -10,7 +10,7 @@ excerptZh: 说明栖境的使用、鱼组购买、会员续期、恢复购买和
 excerptEn: Terms for using FinNest, purchasing animal packs, renewing or restoring memberships, and displaying weather.
 ---
 <!-- zh -->
-**最后更新：2026 年 11 月 15 日**
+**最后更新：2026 年 12 月 20 日**
 
 **生效日期：首次公开发行之日**
 
@@ -28,7 +28,7 @@ excerptEn: Terms for using FinNest, purchasing animal packs, renewing or restori
 
 ### 3.1 免费功能与付费内容
 
-基础鱼儿、造景素材、背景和纯布景小组件可以免费使用。内购开放时，可一次性购买单个鱼组或永久会员。永久会员以及有效期内的月度会员可使用全部鱼组和时间、日期、天气三种显示样式。
+基础鱼儿、造景素材、普通背景和纯布景小组件可以免费使用。单个鱼组和永久会员可一次性购买。永久会员与有效期内的月度会员可使用全部鱼组，并选择显示时间、日期或天气。在 iOS 或 iPadOS 26 及以上版本中，会员还可以使用透明背景。
 
 ### 3.2 计费、续订与取消
 
@@ -42,7 +42,7 @@ excerptEn: Terms for using FinNest, purchasing animal packs, renewing or restori
 
 ## 4. 天气、小组件刷新与本地资料
 
-天气显示取决于位置权限、网络和 Apple Weather 服务。天气仅供日常参考。小组件由 iOS 或 iPadOS 调度刷新。鱼缸布置保存在设备上，选择「删除 App」会移除本地布置。
+天气显示取决于位置权限、网络和 Apple Weather 服务。天气仅供日常参考。编辑或扫码套用鱼缸后，点「保存」更新当前尺寸的布置。小组件由 iOS 或 iPadOS 调度刷新。分享二维码只传递布置信息，不转移购买权益。鱼缸布置保存在设备上，选择「删除 App」会移除本地布置。
 
 你依据适用法律享有的权利继续适用。
 
@@ -54,7 +54,7 @@ excerptEn: Terms for using FinNest, purchasing animal packs, renewing or restori
 - [栖境技术支持](/journal/finnest-technical-support/)
 
 <!-- en -->
-**Last Updated: November 15, 2026**
+**Last Updated: December 20, 2026**
 
 **Effective Date: First public release**
 
@@ -72,7 +72,7 @@ You may arrange a virtual aquarium on a compatible iPhone or iPad and add a matc
 
 ### 3.1 Free Features and Paid Content
 
-Starter fish, scenery assets, backgrounds, and the Scene Only widget are available for free. When in-app purchases are available, you can buy individual animal packs or Lifetime Membership as one-time purchases. Lifetime Membership and an active Monthly Membership include all animal packs and the Time, Date, and Weather display styles.
+Starter fish, scenery assets, standard backgrounds, and the Scene Only widget are free. You can buy individual animal packs or Lifetime Membership as one-time purchases. Lifetime and active monthly members have access to all animal packs and the Time, Date, and Weather styles. Members can also use transparent backgrounds on iOS or iPadOS 26 or later.
 
 ### 3.2 Billing, Renewal, and Cancellation
 
@@ -86,7 +86,7 @@ To restore eligible purchases, use the original Apple Account and tap Restore Pu
 
 ## 4. Weather, Widget Refresh, and Local Data
 
-The Weather display depends on location permission, connectivity, and Apple Weather availability. Weather is provided for general information. iOS or iPadOS schedules widget refreshes. Aquarium layouts are stored on your device. Using Delete App removes the local layouts.
+The Weather display depends on location permission, connectivity, and Apple Weather availability. Weather is provided for general information. After editing or applying a shared layout, tap Save to update that size. iOS or iPadOS schedules widget refreshes. A QR code shares layout data and does not transfer purchases. Aquarium layouts are stored on your device. Using Delete App removes the local layouts.
 
 Your rights under applicable law still apply.
 

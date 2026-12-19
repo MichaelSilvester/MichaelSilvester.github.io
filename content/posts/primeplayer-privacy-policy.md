@@ -10,7 +10,7 @@ excerptZh: 说明 PrimePlayer 在设备本地处理的媒体、设置与权限�
 excerptEn: How PrimePlayer handles local media, settings, permissions, network playback, purchases, retention, and user choices.
 ---
 <!-- zh -->
-**最后更新：2026 年 8 月 5 日**
+**最后更新：2026 年 12 月 20 日**
 
 **生效日期：2026 年 8 月 5 日**
 
@@ -27,7 +27,7 @@ PrimePlayer 的设计与数据处理方式如下：
 - 不会把你的视频、照片、播放历史或文件夹信息上传到开发者运营的服务器；
 - 不会向数据经纪商出售、出租或提供你的个人信息。
 
-你的媒体、播放历史、播放列表和设置主要存储在设备本地。当你使用网络播放、下载、本地网络传输或 Apple App 内购买时，相关信息可能会传输到你选择的网络地址、同一本地网络中的另一台设备或 Apple 服务。
+你的媒体、播放历史、播放列表和设置主要保存在设备本地。播放或下载网络媒体、刷新 IPTV 订阅、浏览器传输、投屏、数据迁移及使用 Apple 服务时，相关信息可能会传送到内容服务器、接收设备或 Apple 服务。
 
 ## 2. App 处理的信息
 
@@ -39,7 +39,7 @@ PrimePlayer 的设计与数据处理方式如下：
 - 文件名、文件类型、文件大小、视频时长及相关媒体元数据；
 - 文件夹名称、播放列表、收藏和排序信息；
 - 播放进度、播放时间和播放历史；
-- 你添加的远程媒体 URL。
+- 远程媒体和 IPTV 订阅地址、频道名称、播放地址、分组、台标地址和刷新时间。
 
 这些信息存储在 App 沙盒或本地数据库中，不会上传到开发者运营的服务器。
 
@@ -67,6 +67,10 @@ PrimePlayer Pro 的订阅、购买、计费和恢复购买由 Apple 通过 Store
 
 我们无法访问你的支付卡号、支付密码或完整支付凭据。Apple 会依据 Apple 隐私政策处理这些信息。
 
+### 2.5 系统搜索、Siri 与快捷指令
+
+开启“在 Spotlight 中显示”后，本 App 会向设备上的系统搜索索引提供视频、文件夹和播放列表的名称等信息。开启“Siri 媒体内容访问”后，Siri 和快捷指令可以按名称查找并打开或播放这些内容。受保护的文件夹及其中的视频、受保护的播放列表、IPTV 订阅列表和频道均不参与上述搜索。两项设置可以分别关闭。关闭按名称访问后，仍可使用“继续播放”。
+
 ## 3. 系统权限
 
 ### 3.1 系统相册访问
@@ -84,13 +88,14 @@ PrimePlayer Pro 的订阅、购买、计费和恢复购买由 Apple 通过 Store
 本地网络权限用于：
 
 - 播放本地网络中可用的媒体流；
-- 通过网页浏览器，在 PrimePlayer 和同一 Wi-Fi 网络中的另一台设备之间传输文件。
+- 通过浏览器与同一 Wi-Fi 网络中的设备传输文件；
+- 发现 DLNA 设备并投屏，或在附近设备之间迁移数据。
 
-只有在你主动启用相关功能时，本地网络传输才会运行。文件会在你的设备与访问本地传输页面的设备之间直接传输，不会经过开发者运营的服务器。
+浏览器传输、DLNA 投屏和数据迁移在设备之间直接进行，不经过开发者运营的服务器。
 
 ### 3.3 生物识别验证
 
-Face ID 或 Touch ID 仅用于验证你是否有权访问或管理受保护的文件夹或播放列表。
+本 App 可通过 Face ID 或 Touch ID 验证你是否有权访问或管理受保护的文件夹、播放列表，或使用数据迁移功能。
 
 生物识别信息由 iOS 安全隔区和系统身份验证服务管理。本 App 无法访问底层面部或指纹信息。
 
@@ -98,7 +103,7 @@ Face ID 或 Touch ID 仅用于验证你是否有权访问或管理受保护的�
 
 ## 4. 网络播放、下载与本地传输
 
-当你输入远程媒体 URL 或播放网络媒体时，本 App 会按照你的指示向相应服务器发送请求。该服务器可能接收正常网络通信所需的信息，包括：
+添加、播放或下载网络媒体，导入或刷新 IPTV 订阅，以及加载频道或台标时，本 App 可能会向相关服务器发送请求。服务器可能接收以下信息。
 
 - 你的 IP 地址；
 - 请求时间；
@@ -111,15 +116,19 @@ Face ID 或 Touch ID 仅用于验证你是否有权访问或管理受保护的�
 
 基于浏览器的本地传输使用本地 HTTP 服务。请仅在可信的 Wi-Fi 网络中使用此功能，尽可能保持身份验证开启，不要将页面显示的用户名或密码告诉未经授权的人，并在传输完成后关闭传输页面。
 
+使用 DLNA 投屏时，接收设备会获得媒体标题和播放地址，可能通过本地 HTTP 服务读取视频和选中的外置字幕，也可能直接访问远程媒体地址。AirPlay 由系统管理。请先确认接收设备和网络可信。
+
+使用数据迁移时，所选视频、字幕、封面、文件夹结构、媒体链接及 IPTV 订阅和频道信息可通过加密连接传送到接收设备。为保留所选文件夹和 IPTV 列表的保护设置，迁移内容可能包括相应的密码和密码提示。生物识别数据不会随之迁移。请在发送前核对接收设备和所选内容。
+
 ## 5. 信息共享与披露
 
 我们不会为广告、营销或数据经纪目的共享你的信息。
 
 信息仅可能在以下情况下传输或披露：
 
-- **Apple 服务：** Apple 处理购买、订阅、恢复购买和 App Store 服务；
-- **你选择的网络服务：** 当你播放或下载远程媒体时，请求会发送到你指定的服务器；
-- **本地网络接收设备：** 当你发起基于浏览器的导入或导出时，文件会传入或传出相关设备；
+- **Apple 服务** 处理购买、订阅、恢复购买以及按你的设置启用的系统功能，如 Siri。
+- **内容服务器** 可能在你访问网络媒体、订阅和频道资源时收到请求。
+- **接收设备** 可在你使用浏览器传输、投屏或数据迁移时接收相应的内容和信息。
 - **法律要求：** 我们可能遵守适用法律、法律程序、法院命令或有权公共机关提出的合法要求。
 
 本 App 使用 VLCKit 进行媒体解码并提供部分网络播放能力。当前集成未配置广告或分析服务。
@@ -143,7 +152,7 @@ Face ID 或 Touch ID 仅用于验证你是否有权访问或管理受保护的�
 
 - 在 App 中查看、编辑或删除媒体、文件夹、播放列表和播放历史；
 - 导出存储在 App 中的媒体文件；
-- 关闭播放历史或其他可选功能；
+- 关闭播放历史、Spotlight 展示或 Siri 按名称访问媒体的功能；
 - 移除文件夹或播放列表保护；
 - 在 iOS“设置”中撤回系统相册、本地网络或生物识别权限；
 - 在 Apple 账户的订阅设置中管理或取消 PrimePlayer Pro 订阅；
@@ -188,7 +197,7 @@ Face ID 或 Touch ID 仅用于验证你是否有权访问或管理受保护的�
 联系邮箱：[MichaelSilvesterCN+PrimePlayer@gmail.com](mailto:MichaelSilvesterCN+PrimePlayer@gmail.com)
 
 <!-- en -->
-**Last Updated: August 5, 2026**
+**Last Updated: December 20, 2026**
 
 **Effective Date: August 5, 2026**
 
@@ -205,7 +214,7 @@ PrimePlayer is designed and handles data as follows:
 - Does not upload your videos, photos, playback history, or folder information to developer-operated servers;
 - Does not sell, rent, or provide your personal information to data brokers.
 
-Your media, playback history, playlists, and settings are primarily stored locally on your device. When you use network playback, downloading, local-network transfer, or Apple in-app purchases, relevant information may be transmitted to a network address you select, another device on the same local network, or an Apple service.
+Your media, playback history, playlists, and settings are stored primarily on your device. Network playback and downloads, IPTV refreshes, browser transfers, casting, data migration, and Apple services may send relevant information to content servers, receiving devices, or Apple services.
 
 ## 2. Information Processed by the App
 
@@ -217,7 +226,7 @@ To provide video importing, playback, organization, downloading, and exporting f
 - File names, file types, file sizes, video durations, and related media metadata;
 - Folder names, playlists, favorites, and sorting information;
 - Playback progress, playback time, and playback history;
-- Remote media URLs that you add.
+- Remote media and IPTV subscription URLs, channel names, stream URLs, groups, logo URLs, and refresh times.
 
 This information is stored in the App’s sandbox or local database and is not uploaded to developer-operated servers.
 
@@ -245,6 +254,10 @@ The App reads only the product identifier, purchase result, and membership entit
 
 We do not have access to your payment card number, payment password, or complete payment credentials. Apple processes this information under the Apple Privacy Policy.
 
+### 2.5 System Search, Siri, and Shortcuts
+
+When you enable “Show in Spotlight,” the App provides details such as video, folder, and playlist names to the search index on your device. “Siri Media Content Access” lets Siri and Shortcuts find, open, or play items by name. Both features exclude protected folders, videos in those folders, protected playlists, IPTV subscription lists, and IPTV channels from searches. You can turn off either setting independently. “Continue Playing” remains available when access by name is off.
+
 ## 3. System Permissions
 
 ### 3.1 Photo Library Access
@@ -261,14 +274,15 @@ The content available to the App depends on whether you grant full access, limit
 
 Local Network permission is used to:
 
-- Play media streams available on your local network;
-- Transfer files between PrimePlayer and another device on the same Wi-Fi network through a web browser.
+- Play media streams available on your local network.
+- Transfer files through a browser on another device on the same Wi-Fi network.
+- Discover DLNA receivers and cast to them, or migrate data between nearby devices.
 
-Local-network transfer operates only when you actively enable the relevant feature. Files are transferred directly between your device and the device accessing the local transfer page. They do not pass through developer-operated servers.
+Browser transfers, DLNA casting, and data migration take place directly between devices without passing through developer-operated servers.
 
 ### 3.3 Biometric Authentication
 
-Face ID or Touch ID is used only to verify whether you are authorized to access or manage protected folders or playlists.
+The App may use Face ID or Touch ID to verify your identity when you access or manage protected folders or playlists, or when you use data migration.
 
 Biometric information is managed by the iOS Secure Enclave and system authentication services. The App cannot access the underlying facial or fingerprint information.
 
@@ -276,7 +290,7 @@ You can change these permissions at any time in iOS Settings. Refusing or withdr
 
 ## 4. Network Playback, Downloads, and Local Transfers
 
-When you enter a remote media URL or play network media, the App sends requests to the corresponding server at your direction. That server may receive information required for normal network communication, including:
+When you add, play, or download remote media, import or refresh an IPTV subscription, or load channels or logos, the App may contact the relevant servers. Those servers may receive the following information.
 
 - Your IP address;
 - The request time;
@@ -289,15 +303,19 @@ Some supported media protocols, including HTTP and FTP, may not provide encrypte
 
 Browser-based local transfer uses a local HTTP service. Use this feature only on a trusted Wi-Fi network, keep authentication enabled when possible, do not share the displayed username or password with unauthorized people, and close the transfer page when the transfer is complete.
 
+When you cast over DLNA, the receiver gets the media title and playback URL. It may read the video and selected external subtitles through a local HTTP service or access a remote media URL directly. The system manages AirPlay. Use a trusted network and verify the receiving device before casting.
+
+Data migration can transfer selected videos, subtitles, covers, folder structure, media links, IPTV subscriptions, and channel details to the receiving device over an encrypted connection. To preserve protection settings for the selected folders and IPTV playlists, the transfer may include their passwords and password hints. Biometric data is excluded. Check the receiving device and your selection before sending.
+
 ## 5. Information Sharing and Disclosure
 
 We do not share your information for advertising, marketing, or data-brokerage purposes.
 
 Information may be transmitted or disclosed only in the following circumstances:
 
-- **Apple services:** Apple processes purchases, subscriptions, purchase restoration, and App Store services;
-- **Network services selected by you:** Requests are sent to the server you specify when you play or download remote media;
-- **Local-network recipient devices:** Files are transferred to or from the relevant device when you initiate a browser-based import or export;
+- **Apple services** handle purchases, subscriptions, purchase restoration, and system features such as Siri according to your settings.
+- **Content servers** may receive requests when you access remote media, subscriptions, or channel resources.
+- **Receiving devices** may receive the relevant content and information during browser transfers, casting, or data migration.
 - **Legal requirements:** We may comply with applicable laws, legal proceedings, court orders, or lawful requests from authorized public authorities.
 
 The App uses VLCKit for media decoding and certain network playback capabilities. The current integration does not configure advertising or analytics services.
@@ -321,7 +339,7 @@ You can manage information processed by the App by:
 
 - Viewing, editing, or deleting media, folders, playlists, and playback history within the App;
 - Exporting media files stored in the App;
-- Disabling playback history or other optional features;
+- Turning off playback history, Spotlight visibility, or Siri access to media by name;
 - Removing folder or playlist protection;
 - Withdrawing Photo Library, Local Network, or biometric permissions in iOS Settings;
 - Managing or canceling a PrimePlayer Pro subscription in your Apple Account subscription settings;

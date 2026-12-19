@@ -10,7 +10,7 @@ excerptZh: MagicDesk 用户协议，说明软件许可、壁纸内容、远程�
 excerptEn: The MagicDesk Terms of Use, covering the software license, wallpaper content, remote services, paid features, privacy, liability, and dispute resolution.
 ---
 <!-- zh -->
-**最后更新：2026 年 8 月 5 日**
+**最后更新：2026 年 12 月 20 日**
 
 **生效日期：2026 年 8 月 5 日**
 
@@ -30,13 +30,13 @@ excerptEn: The MagicDesk Terms of Use, covering the software license, wallpaper 
 
 MagicDesk 是一款面向 macOS 的动态壁纸播放器和管理工具。其功能可能包括：
 
-- 导入本地图片、GIF 和视频；
+- 使用内置壁纸，或导入本地图片、GIF、视频、HTML 文件和网页文件夹；
 - 添加 HTTP 或 HTTPS 图片、视频和网页 URL；
 - 下载远程媒体，并为网页生成封面和本地缓存；
 - 通过搜索、标签、收藏、自定义列表和排序管理壁纸；
 - 将壁纸设置到全部显示器或指定显示器；
 - 使用填充、适应或拉伸等显示方式；
-- 从主窗口、菜单栏或全局快捷键暂停、继续、切换或停止壁纸；
+- 从主窗口、菜单栏或全局快捷键控制壁纸播放，使用快捷键快进或快退视频壁纸；
 - 控制声音、登录启动、程序坞图标和窗口关闭方式；
 - 在电池供电、游戏或全屏工作时自动暂停动态内容；
 - 购买和恢复“永久移除水印”权益。
@@ -92,6 +92,8 @@ MagicDesk 的壁纸库、列表、显示器分配、缓存和设置主要保存�
 
 你可以添加 HTTP 或 HTTPS 图片、视频和网页 URL。使用这些功能时，本 App 会连接你指定的服务器，并可能下载媒体、执行网页内容、使用网页存储或生成本地缓存。
 
+导入本地网页文件夹时，本 App 会将整个文件夹复制到本地缓存。本地网页也可能执行脚本或访问外部资源，请仅导入来自可信来源的文件和文件夹。
+
 远程内容可能随时发生变化、失效、被限制访问或包含不安全、侵权、不适当或恶意内容。开发者不控制第三方服务器，也不保证：
 
 - URL 将持续有效；
@@ -134,7 +136,7 @@ App 内购买由 Apple 通过 App Store 和 StoreKit 处理。你需要使用有
 
 为了实现功能，本 App 可能使用：
 
-- 用户选择文件的只读访问权限和安全范围书签；
+- 用户所选文件和文件夹的只读访问权限和安全范围书签；
 - 网络访问权限，用于远程媒体、网页和 App Store 服务；
 - 系统登录项服务，用于你主动开启的登录后启动；
 - 本地设备、电源、窗口和显示器状态，用于壁纸显示与省电；
@@ -230,7 +232,7 @@ App 内购买由 Apple 通过 App Store 和 StoreKit 处理。你需要使用有
 相关文档：[MagicDesk 隐私政策](/journal/magicdesk-privacy-policy/)
 
 <!-- en -->
-**Last Updated: August 5, 2026**
+**Last Updated: December 20, 2026**
 
 **Effective Date: August 5, 2026**
 
@@ -250,13 +252,13 @@ If you obtain the App through the Apple App Store, your software license is also
 
 MagicDesk is a live-wallpaper player and management tool for macOS. Its features may include:
 
-- Importing local images, GIFs, and videos;
+- Using built-in wallpapers or importing local images, GIFs, videos, HTML files, and webpage folders;
 - Adding HTTP or HTTPS image, video, and webpage URLs;
 - Downloading remote media and creating webpage cover images and local caches;
 - Managing wallpapers with search, tags, favorites, custom lists, and ordering;
 - Assigning wallpapers to every display or a specific display;
 - Using fill, fit, or stretch display modes;
-- Pausing, resuming, switching, or stopping wallpapers from the main window, menu bar, or global shortcuts;
+- Controlling wallpaper playback from the main window, menu bar, or global shortcuts, and using shortcuts to rewind or fast-forward video wallpapers;
 - Controlling sound, launch at login, the Dock icon, and window-closing behavior;
 - Automatically pausing moving content while on battery power, gaming, or working full screen; and
 - Purchasing and restoring the “Permanently Remove Watermark” entitlement.
@@ -312,6 +314,8 @@ Deleting media, caches, or lists, or uninstalling the App, may be irreversible. 
 
 You may add HTTP or HTTPS image, video, and webpage URLs. When you use these features, the App connects to the server you specify and may download media, execute webpage content, use web storage, or create a local cache.
 
+When you import a local webpage folder, the App copies the entire folder to its local cache. Local webpages may also run scripts or access external resources. Import files and folders only from sources you trust.
+
 Remote content may change, expire, become access-restricted, or contain insecure, infringing, inappropriate, or malicious material. The Developer does not control third-party servers and does not guarantee that:
 
 - A URL will remain valid;
@@ -354,7 +358,7 @@ The Developer processes information relating to the App under the [MagicDesk Pri
 
 To provide its features, the App may use:
 
-- Read-only access to user-selected files and security-scoped bookmarks;
+- Read-only access to user-selected files and folders, and the use of security-scoped bookmarks;
 - Network access for remote media, webpages, and App Store services;
 - The system login-item service when you enable launch at login;
 - Local device, power, window, and display state for wallpaper presentation and power saving; and

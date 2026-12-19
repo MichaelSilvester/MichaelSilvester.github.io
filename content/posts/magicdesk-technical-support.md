@@ -18,10 +18,10 @@ excerptEn: MagicDesk FAQs, purchase assistance, and troubleshooting for imports,
 
 ### 如何添加壁纸？
 
-MagicDesk 支持两种添加方式：
+可以直接选用壁纸库里的内置壁纸，也可以用以下两种方式添加自己的素材。
 
-- **“添加文件”：** 选择本地图片、GIF 或视频，也可以直接把文件拖入壁纸库。
-- **“添加 URL”：** 输入 HTTP 或 HTTPS 图片、视频或网页地址。远程媒体会下载到本地缓存；网页会先生成封面和网页缓存，再添加到壁纸库。
+- **“添加文件”** 可以导入本地图片、GIF、视频、HTML 文件或网页文件夹。也可以把素材拖入壁纸库。
+- **“添加 URL”** 可以输入 HTTP 或 HTTPS 图片、视频或网页地址。远程媒体会下载到本地，在线网页会生成封面和网页缓存。
 
 添加后选中素材，在右侧预览中选择“填充”“适应”或“拉伸”，然后设置到全部屏幕或指定屏幕。
 
@@ -32,6 +32,7 @@ MagicDesk 支持：
 - **视频：** MP4、MOV、M4V、AVI；
 - **图片：** JPG/JPEG、PNG、WebP、HEIC/HEIF、BMP、TIFF、AVIF；
 - **动态图片：** GIF；
+- **本地网页：** HTML、HTM 或包含入口文件的网页文件夹；
 - **远程内容：** HTTP 或 HTTPS 图片、视频和网页 URL。
 
 实际显示和播放还取决于文件编码、文件完整性、服务器响应、macOS 解码能力与 Mac 性能。受支持的扩展名不代表该扩展名下的所有文件都一定兼容。
@@ -93,9 +94,13 @@ MagicDesk 只支持 HTTP 或 HTTPS 地址；如果只输入域名，App 会自�
 
 HTTP 链接没有传输加密，建议使用 HTTPS。
 
-### 为什么网页壁纸没有封面或无法添加？
+### 本地网页缺少图片或样式，怎么办？
 
-添加网页时，MagicDesk 必须等待页面加载完成，并生成网页封面和网页归档。以下情况可能导致失败：
+单独导入 HTML 或 HTM 文件时，MagicDesk 只复制这一个文件。如果网页还用到本地图片、样式表或脚本，请把它们和网页放在同一文件夹内，保留相对路径。确认文件夹根目录有 index.html 或 index.htm，将符号链接替换为实际文件，再导入整个文件夹。
+
+### 为什么在线网页没有封面或无法添加？
+
+通过 URL 添加网页时，MagicDesk 必须等待页面加载完成，并生成网页封面和网页归档。以下情况可能导致失败：
 
 - 页面加载时间过长或网络中断；
 - 网站证书、重定向或脚本发生错误；
@@ -107,7 +112,7 @@ HTTP 链接没有传输加密，建议使用 HTTPS。
 
 ### 网页壁纸离线时如何工作？
 
-网络可用时，MagicDesk 优先加载远程网页；离线时会尝试使用添加网页时保存的缓存。如果网页依赖实时接口、登录状态或未包含在归档中的资源，离线显示可能不完整。
+本地网页从导入的副本加载。在线网页优先从原网址加载，离线时会尝试使用已保存的网页缓存。两种网页如果依赖在线资源、实时数据或登录状态，离线时都可能显示不完整。
 
 ## 显示器与播放
 
@@ -169,6 +174,10 @@ MagicDesk 默认可能以静音状态播放。请检查：
 MagicDesk 可以驻留在菜单栏并继续显示动态壁纸。你可以在“设置”>“通用”中选择程序坞图标的显示状态，以及关闭主窗口时最小化、隐藏窗口或退出 App。
 
 如果只关闭或隐藏窗口，请通过菜单栏图标重新打开主窗口。选择“关闭软件”才会退出 App。
+
+### 如何调整视频壁纸的播放进度？
+
+在“设置”>“快捷键”里查看或设置“快退”和“快进”。按住快捷键可以连续调整进度，松开即停止。使用多台显示器时，所有支持此操作的视频壁纸会一起调整，各自显示播放进度。
 
 ### 全局快捷键不工作怎么办？
 
@@ -252,9 +261,9 @@ Having trouble using MagicDesk? Find answers to common questions, purchase assis
 
 ### How do I add a wallpaper?
 
-MagicDesk supports two methods:
+Choose a built-in wallpaper from the library or add your own in one of two ways.
 
-- **“Add Files”:** Choose local images, GIFs, or videos, or drag files directly into the wallpaper library.
+- **“Add Files”** lets you import local images, GIFs, videos, HTML files, or webpage folders. You can also drag them into the library.
 - **“Add URL”:** Enter an HTTP or HTTPS image, video, or webpage address. Remote media is downloaded to a local cache. A webpage is added after the App creates a cover image and webpage cache.
 
 After adding an item, select it, choose Fill, Fit, or Stretch in the preview, and assign it to every display or a specific display.
@@ -265,7 +274,8 @@ MagicDesk supports:
 
 - **Video:** MP4, MOV, M4V, and AVI;
 - **Images:** JPG/JPEG, PNG, WebP, HEIC/HEIF, BMP, TIFF, and AVIF;
-- **Animated images:** GIF; and
+- **Animated images:** GIF;
+- **Local webpages:** HTML or HTM files, or webpage folders with an index file; and
 - **Remote content:** HTTP or HTTPS image, video, and webpage URLs.
 
 Actual display and playback also depend on encoding, file integrity, server responses, macOS decoding support, and Mac performance. A supported extension does not guarantee compatibility with every file that uses it.
@@ -327,9 +337,13 @@ Confirm that the network is stable and check whether the server returns an error
 
 HTTP does not encrypt transmission, so HTTPS is recommended.
 
-### Why does a webpage have no cover image or fail to add?
+### Why is my local webpage missing images or styles?
 
-When adding a webpage, MagicDesk must wait for the page to load and then create a cover image and web archive. It may fail when:
+When you import a single HTML or HTM file, MagicDesk copies only that file. If the page uses local images, stylesheets, or scripts, keep them in the webpage folder with their relative paths intact. Make sure the folder has an index.html or index.htm file at its root, replace symbolic links with actual files, and import the entire folder.
+
+### Why does an online webpage have no cover image or fail to import?
+
+When adding a webpage by URL, MagicDesk must wait for the page to load and then create a cover image and web archive. It may fail when:
 
 - Loading is slow or the network disconnects;
 - A certificate, redirect, or script fails;
@@ -341,7 +355,7 @@ Confirm that the page opens in Safari, then return to MagicDesk and retry. For p
 
 ### How does a webpage wallpaper work offline?
 
-When the network is available, MagicDesk prefers the remote webpage. When offline, it attempts to use the cache saved when you added the page. A webpage that depends on live APIs, a login session, or resources omitted from the archive may be incomplete offline.
+Local webpages load from the imported copy. Online webpages load from the original URL when possible and use the saved cache when offline, if available. Both types may appear incomplete offline if they depend on remote resources, live data, or a login session.
 
 ## Displays and Playback
 
@@ -403,6 +417,10 @@ When “Automatically pause when disconnected from external power” is enabled,
 MagicDesk can remain in the menu bar and continue displaying live wallpapers. Under Settings > General, choose whether to show the Dock icon and whether closing the main window minimizes it, hides it, or quits the App.
 
 If you only close or hide the window, reopen the main window from the menu-bar icon. The App exits only when you choose “Quit Application.”
+
+### How do I rewind or fast-forward a video wallpaper?
+
+Go to Settings > Shortcuts to check or change the rewind and fast-forward shortcuts. Hold a shortcut to keep moving through the video and release it to stop seeking. If you use multiple displays, all supported video wallpapers seek together and each display shows its own playback position.
 
 ### What should I do if global shortcuts do not work?
 

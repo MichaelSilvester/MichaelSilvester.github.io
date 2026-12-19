@@ -6,8 +6,8 @@ category: support
 featured: false
 titleZh: Picturium 开发者技术支持
 titleEn: Picturium Technical Support
-excerptZh: Picturium 常见问题、购买帮助与故障排查，包括打开图片、支持格式、裁剪与标注、马赛克遮挡、导出与文件访问权限。
-excerptEn: Picturium FAQs, purchase assistance, and troubleshooting for opening images, supported formats, cropping and annotation, mosaic redaction, export, and file-access permissions.
+excerptZh: 了解多窗口看图、GIF 与 APNG 裁剪、标注、保存和文件权限，以及如何去除水印或恢复购买。
+excerptEn: Get help with multiple windows, GIF and APNG cropping, annotation, saving, file access, watermark removal, and restoring purchases.
 ---
 <!-- zh -->
 使用 Picturium 时遇到问题？你可以在下面查看常见问题、购买帮助和故障排查步骤，也可以联系我们获取进一步支持。
@@ -26,13 +26,17 @@ Picturium 支持三种打开方式：
 
 打开一个文件夹会以缩略图形式浏览其中的图片，选中任意一张即可进入查看和编辑。
 
+### 怎么同时对比两张图片？
+
+选择“文件”>“新建窗口”或按 Command-N，在新窗口打开另一张图片，便可并排查看。
+
 ### 支持哪些文件格式？
 
 Picturium 支持：
 
 - **常见图片：** JPG/JPEG、PNG、GIF、HEIC/HEIF、TIFF、BMP、WebP、ICO、ICNS；
 - **相机 RAW 格式：** DNG、RAW、ARW、CR2、CR3、NEF、ORF、RAF、RW2、SRW；
-- **动态图片：** GIF，会自动播放并可暂停或继续。
+- **动态图片** 支持播放、暂停和继续播放 GIF 及动态 PNG（APNG）。
 
 实际显示和编辑效果还取决于文件是否完整、具体编码方式与 macOS 系统的图片解码能力。受支持的扩展名不代表该扩展名下的所有文件都一定能正确显示。
 
@@ -50,7 +54,7 @@ Picturium 支持：
 
 ### 如何裁剪、旋转图片？
 
-进入编辑模式后，可以使用裁剪工具框选保留区域并确认，或使用旋转工具调整图片方向。确认前可以随时取消或调整选区。
+进入编辑模式后，可以使用裁剪工具框选保留区域并确认，或使用旋转工具调整图片方向。确认前可以随时取消或调整选区。GIF 和 APNG 也可以裁剪。保存时如果提示“保存为 GIF”，请选择该选项保留动画和原图。
 
 ### 如何添加涂鸦或文字标注？
 
@@ -66,12 +70,12 @@ Picturium 支持：
 
 ## 保存与导出
 
-### “保存”和“导出”有什么区别？
+### 如何保留原图？
 
-- **保存：** 将编辑结果写回原始文件，会覆盖原文件内容，且此操作通常无法撤销；
-- **导出：** 将编辑结果保存为新文件，可以选择与原文件不同的格式，原始文件保持不变。
+- 选择“保存为新图片”，使用不同的文件名或位置保存处理结果。
+- 选择“保存为当前图片”会覆盖原文件，通常无法撤销。
 
-编辑重要或唯一的图片前，建议先用“导出”生成副本，或自行备份原始文件。
+免费版的编辑预览和处理结果带水印。要保留未加水印的原图，请先备份或另存副本。
 
 ### 保存失败或提示无法访问文件怎么办？
 
@@ -86,7 +90,7 @@ Picturium 支持：
 
 ### 分享图片时找不到某些格式怎么办？
 
-分享面板中可用的格式和目标 App 由 macOS 系统决定。如果分享失败，可以先使用“导出”将图片保存为常见格式（如 PNG 或 JPEG），再通过 Finder 或其他 App 分享。
+分享面板中可用的格式和目标 App 由 macOS 系统决定。如果分享失败，可以先使用“另存为”将图片保存为常见格式（如 PNG 或 JPEG），再通过 Finder 或其他 App 分享。
 
 ## 权限与自动化
 
@@ -98,20 +102,19 @@ Picturium 支持：
 
 Picturium 使用 macOS 沙盒机制，只能访问你主动选择过的文件和文件夹。如果重启 Mac、移动文件位置或清除了系统权限记录，可能需要重新通过“打开”或拖放选择一次，才能恢复访问。
 
-## 购买
+## 会员与购买
 
-### Picturium 如何购买？
+### 怎样去除水印？
 
-Picturium 在 App Store 上以一次性付费下载的方式提供，具体价格以 App Store 商品页面显示为准，购买后即可完整使用全部功能，不包含应用内购买或订阅。
+Picturium 可以免费下载，查看和编辑功能均可使用。在 Picturium 菜单中选择“永久去除水印”，通过一次性 App 内购买即可去除编辑预览和新保存、导出结果中的水印，无需订阅。
 
-### 已经购买过，如何在另一台 Mac 上安装？
+### 以前付费下载过，还要再买吗？
 
-请在该 Mac 上使用同一 Apple 账户登录 App Store，然后：
+不需要。此前付费下载的用户已包含会员权益。请使用当时购买的 Apple 账户登录 Mac App Store。
 
-- 打开 App Store，进入“已购项目”；
-- 找到 Picturium 并点击“下载”或云朵图标；
+### 换了 Mac 或重装后仍有水印怎么办？
 
-无需重复付款。如果找不到已购记录，请确认登录的 Apple 账户与购买时一致。
+用原购买账户下载并打开 Picturium，连接网络，在会员页面点“恢复购买”。若仍无法验证，请先核对购买记录，再[联系支持](mailto:MichaelSilvesterCN+Picturium@gmail.com)，无需重复购买。
 
 ## 联系支持
 
@@ -151,7 +154,11 @@ Picturium supports three ways to open content:
 - Choose “Open” to select an image or folder from the system file panel; or
 - Open an image file with Picturium from Finder.
 
-Opening a folder shows its images as thumbnails; select one to view and edit it.
+Opening a folder shows its images as thumbnails. Select one to view and edit it.
+
+### How do I compare two images side by side?
+
+Choose File > New Window or press Command-N, then open the second image in that window.
 
 ### Which file formats are supported?
 
@@ -159,7 +166,7 @@ Picturium supports:
 
 - **Common images:** JPG/JPEG, PNG, GIF, HEIC/HEIF, TIFF, BMP, WebP, ICO, and ICNS;
 - **Camera RAW formats:** DNG, RAW, ARW, CR2, CR3, NEF, ORF, RAF, RW2, and SRW; and
-- **Animated images:** GIF, which plays automatically and can be paused or resumed.
+- **Animated images** include GIFs and animated PNGs (APNGs). You can play, pause, and resume them.
 
 Actual display and editing also depend on whether the file is complete, its specific encoding, and macOS system image-decoding support. A supported extension does not guarantee that every file using it will display correctly.
 
@@ -177,7 +184,7 @@ The first time you browse a large folder or one with many high-resolution RAW fi
 
 ### How do I crop or rotate an image?
 
-In editing mode, use the crop tool to select the area to keep and confirm it, or use the rotate tool to change the image orientation. You can cancel or adjust the selection at any time before confirming.
+In editing mode, use the crop tool to select the area to keep and confirm it, or use the rotate tool to change the image orientation. You can cancel or adjust the selection at any time before confirming. You can also crop GIFs and APNGs. If prompted, choose Save as GIF to keep the animation and preserve the original file.
 
 ### How do I add freehand drawing or text annotations?
 
@@ -193,12 +200,12 @@ Undo history is valid for the current editing session. It is cleared when you cl
 
 ## Saving and Exporting
 
-### What is the difference between “Save” and “Export”?
+### How do I keep the original image?
 
-- **Save:** Writes the edit back to the original file, overwriting its content; this is usually irreversible.
-- **Export:** Saves the edit as a new file, optionally in a different format, leaving the original file unchanged.
+- Choose “Save as New Image” and use a different filename or location for your edits.
+- “Replace Current Image” overwrites the original file. You usually cannot undo this.
 
-Before editing an important or irreplaceable image, use “Export” to create a copy first, or keep your own backup of the original.
+The free version adds a watermark to editing previews and processed images. Back up the original or save a separate copy to keep the unwatermarked source.
 
 ### What should I do if saving fails or the file is inaccessible?
 
@@ -213,7 +220,7 @@ If access has become invalid, open the file or its folder again so the system ca
 
 ### Why are some formats missing when I share an image?
 
-The formats and destination apps available in the share sheet are determined by macOS. If sharing fails, use “Export” first to save the image in a common format such as PNG or JPEG, then share it through Finder or another app.
+The formats and destination apps available in the share sheet are determined by macOS. If sharing fails, use “Save As” first to save the image in a common format such as PNG or JPEG, then share it through Finder or another app.
 
 ## Permissions and Automation
 
@@ -225,20 +232,19 @@ This feature uses Apple Events to ask Finder to open the system “Get Info” w
 
 Picturium uses the macOS sandbox and can only access files and folders you have chosen. After restarting your Mac, moving a file, or clearing system permission records, you may need to select the file or folder again through “Open” or drag-and-drop to restore access.
 
-## Purchases
+## Membership and Purchases
 
-### How do I buy Picturium?
+### How do I remove watermarks?
 
-Picturium is offered on the App Store as a one-time paid download; the actual price is shown on the App Store product page. After purchase, you get full access to all features, with no in-app purchases or subscriptions.
+Picturium is free to download and includes all viewing and editing tools. In the Picturium menu, choose “Remove Watermarks Forever.” A one-time in-app purchase removes watermarks from editing previews and future saves and exports. No subscription is required.
 
-### I already bought it — how do I install it on another Mac?
+### I paid to download Picturium. Do I need to buy it again?
 
-Sign in to the App Store with the same Apple Account on that Mac, then:
+No. Membership is included for customers who paid to download the app. Sign in to the Mac App Store with the Apple Account you used for that purchase.
 
-- Open the App Store and go to “Purchased”;
-- Find Picturium and choose “Download” or the cloud icon.
+### Why do I still see watermarks after reinstalling or switching Macs?
 
-No additional payment is required. If you don’t see your purchase, confirm you are signed in with the same Apple Account used to buy it.
+Download and open Picturium with the original Apple Account, connect to the internet, and select “Restore Purchases” on the membership screen. If verification still fails, check your purchase history and [contact support](mailto:MichaelSilvesterCN+Picturium@gmail.com) before making another purchase.
 
 ## Contact Support
 
