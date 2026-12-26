@@ -6,8 +6,8 @@ category: support
 featured: false
 titleZh: 烬夜猎人技术支持
 titleEn: Ashen Hunters Technical Support
-excerptZh: 了解地图解锁、远征和无尽试炼的存档、宠物与补给，以及购买和订阅。
-excerptEn: Get help unlocking maps, saving expeditions and Endless Trials, using pets and supplies, and managing purchases and subscriptions.
+excerptZh: 了解地图解锁、武器进化、各模式独立存档、宠物与补给，以及购买和订阅。
+excerptEn: Get help with map unlocks, weapon evolution, separate saves for each mode, pets, supplies, purchases, and subscriptions.
 ---
 <!-- zh -->
 烬夜猎人适用于运行 iOS / iPadOS 17.0 或更高版本的 iPhone 和 iPad，采用横屏操作。英文名称为 Ashen Hunters。如需帮助，请联系 [MichaelSilvesterCN+AshenHunters@gmail.com](mailto:MichaelSilvesterCN+AshenHunters@gmail.com)，并注明“烬夜猎人”。
@@ -16,21 +16,21 @@ excerptEn: Get help unlocking maps, saving expeditions and Endless Trials, using
 
 ### 如何操作，能否离线游玩
 
-左侧摇杆移动，武器自动攻击；右侧按钮释放角色主动技能。通过击败敌人、拾取经验和选择升级，组合武器、被动与进化，在约 20 分钟的远征中挑战最终首领。战斗可以离线进行；加载商品、购买、恢复购买和更新会员资格使用 Apple 服务，可能需要联网。
+用左侧摇杆移动，武器自动攻击，点右侧按钮释放猎人的主动技能。击败敌人、拾取经验，升级时搭配武器和被动技能。常速下，闪击狩猎和远征的首领分别在 8 分钟和 20 分钟后登场。战斗可离线进行。App 内购买由 Apple 处理，需联网完成。加载商品、恢复购买和更新会员资格也会使用 Apple 服务。
 
 ### 哪些内容免费，为什么地图打不开
 
-两名角色、六件基础武器和完整单局免费。六张地图也全部免费，按荒墓庭园 → 血月荆林 → 沉没圣堂 → 熔烬铸堡 → 霜噬山隘 → 永夜王庭的顺序推进。
+前两名猎人和 10 件武器免费，无需购买即可体验完整对局。全部 24 件遗物均可通过游玩获得，部分遗物需完成猎人挑战才能解锁。六张地图也全部免费，按荒墓庭园 → 血月荆林 → 沉没圣堂 → 熔烬铸堡 → 霜噬山隘 → 永夜王庭的顺序推进。
 
-第一张地图默认开放。开始后续地图的新局前，需要在它之前的所有地图任意难度获胜；界面会提示最早尚未满足的地图。各地图的更高难度也需按通关进度开启。购买会员或内容包不会跳过这些要求。
+第一张地图默认开放。要解锁后续地图，须先在远征中依次通关所有前序地图，难度不限。出战页会提示最早尚未通关的地图。更高难度也需在远征中通关解锁。会员和内容包不能跳过这些要求。
 
 ### 如何开启无尽试炼
 
-先在该地图的任意难度赢得一次普通远征，再在出战准备中选择“无尽试炼”。试炼中击败首领后战斗继续，可获得魂烬，但不会推进普通远征的地图或难度解锁进度。
+在远征中以任意难度通关该地图，再到出战页选择“无尽试炼”。试炼中击败首领后战斗继续。闪击狩猎和无尽试炼都能赚取魂烬，但不会解锁新地图或更高难度。
 
 ### 武器怎样进化
 
-在图鉴查看武器的进化配方，将武器升至 8 级、对应被动升至 3 级，并存活至少 10 分钟后，可在升级候选中选择符合条件的进化。进化需要满足配方和本局条件，单独购买武器包不会立即获得一局内的进化武器。
+在图鉴中查看武器对应的被动技能。新开的闪击狩猎需要 5 级武器和 2 级对应被动。远征和无尽试炼需要 8 级武器和 3 级对应被动。满足条件后即可选择进化，无需等到第 10 分钟。购买军械包不会跳过进化条件。旧版存档续玩时沿用开局时的规则。
 
 ## 宠物、外观与补给
 
@@ -48,9 +48,9 @@ excerptEn: Get help unlocking maps, saving expeditions and Endless Trials, using
 
 ## 暂停与保存
 
-### 远征和试炼能分别保存吗
+### 不同模式的进度能分别保存吗
 
-可以。普通远征和无尽试炼各保留一局未完成的进度。战斗中打开暂停页，选择“保存并返回避难所”。回到首页后，点“继续远征”或“继续试炼”恢复对应的一局。切到后台也会触发暂停与保存，返回后需手动继续。
+可以。闪击狩猎、远征和无尽试炼各保留一局未完成的进度。暂停后选择“保存并返回避难所”，再从首页点选对应模式的存档，即可继续该局。若同一模式已有存档，开始新局前会提示确认覆盖。切到后台也会触发暂停与保存，返回后需手动继续。
 
 请确认保存成功再退出。遇到保存错误时，保留 App 并联系支持，不要立即卸载重装。
 
@@ -95,21 +95,21 @@ Ashen Hunters supports iPhone and iPad running iOS / iPadOS 17.0 or later and us
 
 ### How do I play and does it work offline
 
-Move with the left joystick. Weapons attack automatically; use the right button for your character's active skill. Defeat enemies, collect experience, and choose upgrades to combine weapons, passives, and evolutions in a run of about 20 minutes ending with a final boss. Combat works offline. Product loading, purchases, restoration, and membership updates use Apple services and may need internet access.
+Move with the left joystick. Weapons attack automatically. Tap the button on the right to use your hunter’s active skill. Defeat enemies, collect XP, and choose weapons and passive skills as you level up. At normal speed, the boss arrives after 8 minutes in Blitz Hunt and 20 minutes in Expedition. Combat works offline. Apple processes in-app purchases, which require an internet connection. The game also uses Apple services to load products, restore purchases, and update membership status.
 
 ### What is free and why is a map locked
 
-Two characters, six base weapons, and a full playable run are free. All six maps are also free, progressing through Graveyard Garden → Bloodmoon Thicket → Drowned Cathedral → Emberforge Citadel → Frostbite Pass → Court of Endless Night.
+You can play full runs for free with the first two hunters and 10 weapons. All 24 relics are available through gameplay. Some require you to complete hunter challenges. All six maps are free, progressing through Graveyard Garden → Bloodmoon Thicket → Drowned Cathedral → Emberforge Citadel → Frostbite Pass → Court of Endless Night.
 
-The first map opens immediately. Starting a new run on a later map requires victory on any difficulty in every preceding map. The game identifies the earliest missing prerequisite. Higher difficulties unlock through each map's progression. Memberships and packs do not skip these requirements.
+The first map is available from the start. To unlock a later map, clear all preceding maps in Expedition on any difficulty. The preparation screen shows the first map you still need to clear. Expedition victories also unlock higher difficulties. Memberships and packs do not bypass these requirements.
 
 ### How do I unlock Endless Trial?
 
-Win a regular expedition on that map at any difficulty, then select Endless Trial during run preparation. The fight continues after you defeat a boss. Trials award Soul Embers but do not unlock new maps or difficulties for regular expeditions.
+Clear the map in Expedition on any difficulty, then select Endless Trial when preparing your run. The fight continues after you defeat a boss. Both Blitz Hunt and Endless Trial award Soul Embers, but neither unlocks new maps or higher difficulties.
 
 ### How do weapons evolve
 
-Check evolution recipes in the Codex. Reach weapon level 8, obtain its matching passive at level 3, and survive at least 10 minutes. An eligible evolution can then appear among upgrade choices. Buying a weapon pack grants content access; it does not immediately equip an evolved weapon in a run.
+Check the Codex for the passive skill that matches your weapon. In new Blitz Hunt runs, raise the weapon to level 5 and its passive to level 2. In Expedition and Endless Trial, raise them to levels 8 and 3 respectively. You can choose the evolution once you meet these requirements without waiting 10 minutes. Buying the Armory Pack does not skip these steps. Runs saved in earlier versions keep their original rules.
 
 ## Pets, skins, and supplies
 
@@ -127,9 +127,9 @@ Buy supplies in run preparation for 1,000 Soul Embers each. Buying increases inv
 
 ## Pausing and saving
 
-### Can I save an expedition and an Endless Trial separately?
+### Can I save a run in each mode?
 
-Yes. Each mode keeps one unfinished run. Pause during combat and choose SAVE & RETURN. Select Resume run or Resume trial on the home screen to return to the corresponding save. Moving the app to the background also pauses and saves the run. Resume manually after returning.
+Yes. Blitz Hunt, Expedition, and Endless Trial each keep one unfinished run. Pause and choose SAVE & RETURN. To continue, select the save for that mode on the home screen. If you start a new run in the same mode, the game asks before replacing your save. Moving the app to the background also pauses and saves the run. Resume manually when you return.
 
 Confirm that saving succeeds before leaving. If you see a save error, keep the app installed and contact support.
 

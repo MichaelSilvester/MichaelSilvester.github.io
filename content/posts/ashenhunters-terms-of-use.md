@@ -10,7 +10,7 @@ excerptZh: 免费地图与进度、永久内容包、会员订阅、恢复购买
 excerptEn: Rules for free maps and progression, permanent packs, memberships, purchase restoration, and local saves.
 ---
 <!-- zh -->
-**最后更新及生效日期：2026 年 11 月 7 日**
+**2026 年 11 月 7 日生效，2026 年 12 月 27 日更新**
 
 本协议适用于 Michael Silvester（下称“开发者”）提供的烬夜猎人。本游戏的英文名称为 Ashen Hunters。请在使用前阅读；如不接受，请停止使用。未成年人应在监护人指导下使用和购买。
 
@@ -24,9 +24,9 @@ excerptEn: Rules for free maps and progression, permanent packs, memberships, pu
 
 ## 2. 免费内容与游戏进度
 
-免费内容包含两名角色、六件基础武器及完整单局体验。六张地图均免费，按照荒墓庭园、血月荆林、沉没圣堂、熔烬铸堡、霜噬山隘、永夜王庭的顺序推进。
+前两名猎人和 10 件武器免费，无需购买即可体验完整对局。全部 24 件遗物均可通过游玩获得，部分遗物需完成猎人挑战才能解锁。六张地图均免费，按照荒墓庭园、血月荆林、沉没圣堂、熔烬铸堡、霜噬山隘、永夜王庭的顺序推进。
 
-第一张地图默认开放。开启后续地图的新局前，须在其所有前序地图的任意难度获胜；各地图的更高难度仍需按通关进度开放。会员和永久内容包均不免除这些要求。
+第一张地图默认开放。要在后续地图开新局，须先在远征中依次通关所有前序地图，难度不限。在远征中通关一张地图，即可挑战该图的无尽试炼。更高难度按该图的远征通关进度解锁。会员和永久内容包均不免除这些要求。
 
 魂烬通过游戏获得，用于天赋和单局补给等游戏内功能。补给购买和携带按游戏显示的数量与规则消耗，当前每份补给消耗 1000 魂烬。魂烬和补给不能兑换现金或在玩家之间交易，当前也不通过消耗型内购出售。
 
@@ -61,7 +61,7 @@ excerptEn: Rules for free maps and progression, permanent packs, memberships, pu
 
 游戏不提供开发者账户、服务器存档或跨设备进度同步。游戏进度、魂烬、补给、设置和单局快照保存在设备本地。**删除 App、设备遗失、损坏或存储异常可能导致数据丢失，开发者无法从云端找回。** 系统备份和迁移受 Apple 系统及你的设置影响，不属于本游戏保证的恢复服务。
 
-战斗可离线进行；购买、恢复购买、加载商品及更新有效权益需要使用 Apple 服务。请通过游戏暂停和保存入口管理未完成的远征，避免在存档问题排查时卸载 App。
+战斗可离线进行。App 内购买由 Apple 处理，需联网完成。加载商品、恢复购买和更新会员资格也会使用 Apple 服务。请通过游戏暂停和保存入口管理未完成的对局，避免在存档问题排查时卸载 App。
 
 ## 7. 更新与第三方服务
 
@@ -79,7 +79,7 @@ excerptEn: Rules for free maps and progression, permanent packs, memberships, pu
 - [隐私政策](/journal/ashenhunters-privacy-policy/)
 
 <!-- en -->
-**Last updated and effective: November 7, 2026**
+**Effective November 7, 2026. Last updated December 27, 2026.**
 
 These terms apply to Ashen Hunters, provided by Michael Silvester (“the Developer”). The Simplified Chinese name is 烬夜猎人. Read these terms before use. If you do not agree, stop using the game. Minors should use the game and make purchases with a guardian's guidance.
 
@@ -93,9 +93,9 @@ Use the game through authorized channels. Do not forge purchase access, interfer
 
 ## 2. Free content and progression
 
-Free content includes two characters, six base weapons, and a full playable run. All six maps are free, progressing through Graveyard Garden, Bloodmoon Thicket, Drowned Cathedral, Emberforge Citadel, Frostbite Pass, and Court of Endless Night.
+You can play full runs for free with the first two hunters and 10 weapons. All 24 relics are available through gameplay. Some require you to complete hunter challenges. All six maps are free, progressing through Graveyard Garden, Bloodmoon Thicket, Drowned Cathedral, Emberforge Citadel, Frostbite Pass, and Court of Endless Night.
 
-The first map opens immediately. Starting a new run on a later map requires victory on any difficulty in every preceding map. Higher difficulties unlock through each map's progression. Memberships and permanent packs do not remove these requirements.
+The first map is available from the start. To start a run on a later map, clear all preceding maps in Expedition on any difficulty. Clearing a map in Expedition unlocks its Endless Trial. Higher difficulties unlock as you progress in Expedition on that map. Memberships and permanent packs do not remove these requirements.
 
 Earn Soul Embers through gameplay and spend them on features such as talents and run supplies. Supply purchases and loadouts consume resources under the displayed rules; each supply currently costs 1,000 Soul Embers. Soul Embers and supplies have no cash redemption or player-to-player trading and are not currently sold through consumable in-app purchases.
 
@@ -130,7 +130,7 @@ Apple handles payments and refund requests under its applicable rules. Refunds, 
 
 The game provides no developer account, server saves, or cross-device progress sync. Progress, Soul Embers, supplies, settings, and run snapshots remain on your device. **Deleting the app, losing or damaging your device, or storage problems may cause data loss. The Developer cannot recover it from a cloud copy.** System backups and migration depend on Apple and your settings and are not a recovery service guaranteed by this game.
 
-Combat works offline. Purchases, restoration, product loading, and entitlement updates use Apple services. Manage unfinished runs through the game's pause and save controls. Keep the app installed while troubleshooting save problems.
+Combat works offline. Apple processes in-app purchases, which require an internet connection. The game also uses Apple services to load products, restore purchases, and update membership status. Manage unfinished runs through the game’s pause and save controls. Keep the app installed while troubleshooting save problems.
 
 ## 7. Updates and third-party services
 

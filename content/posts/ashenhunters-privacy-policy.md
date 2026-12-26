@@ -10,7 +10,7 @@ excerptZh: 了解本地进度、单局存档、Apple 购买、系统权限和支
 excerptEn: How local progress, saved runs, Apple purchases, system permissions, and support emails are handled.
 ---
 <!-- zh -->
-**最后更新及生效日期：2026 年 11 月 7 日**
+**2026 年 11 月 7 日生效，2026 年 12 月 27 日更新**
 
 本政策说明 Michael Silvester（下称“我们”）提供的烬夜猎人如何处理信息。本游戏的英文名称为 Ashen Hunters。隐私问题请联系 [MichaelSilvesterCN+AshenHunters@gmail.com](mailto:MichaelSilvesterCN+AshenHunters@gmail.com)，并在邮件中注明“烬夜猎人”。
 
@@ -22,8 +22,8 @@ excerptEn: How local progress, saved runs, Apple purchases, system permissions, 
 
 ## 2. 设备本地处理的信息
 
-- **进度与养成：** 魂烬余额、天赋、补给库存、地图及难度解锁、武器发现记录、近期远征记录和结算记录。
-- **单局存档：** 为继续远征保存的角色、地图、难度、武器与被动、宠物、补给、战斗状态及随机状态。
+- **进度与养成：** 魂烬余额、天赋、补给库存、地图及难度解锁、武器发现记录、近期对局记录和结算记录。
+- **单局存档：** 为继续对局保存的模式、角色、地图、难度、武器、被动、遗物、宠物、补给、战斗状态及随机状态。
 - **设置与选择：** 语言、音乐与音效音量、触觉反馈、伤害数字、特效、帧率、摇杆设置，以及选中的角色、外观和宠物。
 - **购买访问状态：** App 通过 StoreKit 读取商品、经验证的交易、购买撤销信息和订阅有效状态，以展示商品、判断内容访问资格并恢复符合条件的购买。
 
@@ -35,7 +35,7 @@ excerptEn: How local progress, saved runs, Apple purchases, system permissions, 
 
 Apple 处理付款、Apple 账户和相关交易信息。App 接收提供商品和验证权益所需的信息；我们不能获取你的支付卡号、Apple 账户密码或完整付款凭据。Apple 的处理方式见 [App Store 与隐私](https://www.apple.com/legal/privacy/data/zh-cn/app-store/)。
 
-加载商品、购买、恢复购买和更新会员资格可能需要联网。恢复购买不会把本机游戏进度同步到另一台设备。
+App 内购买由 Apple 处理，需联网完成。加载商品、恢复购买和更新会员资格也会使用 Apple 服务。恢复购买不会把本机游戏进度同步到另一台设备。
 
 ## 4. 系统权限与外部页面
 
@@ -79,7 +79,7 @@ App 使用系统存储和数据保护机制降低未授权访问风险，但不�
 - [用户协议](/journal/ashenhunters-terms-of-use/)
 
 <!-- en -->
-**Last updated and effective: November 7, 2026**
+**Effective November 7, 2026. Last updated December 27, 2026.**
 
 This policy explains how Ashen Hunters, provided by Michael Silvester (“we”), handles information. The Simplified Chinese name is 烬夜猎人. For privacy questions, contact [MichaelSilvesterCN+AshenHunters@gmail.com](mailto:MichaelSilvesterCN+AshenHunters@gmail.com) and mention Ashen Hunters.
 
@@ -92,7 +92,7 @@ Progress and settings are processed on your device. Purchases, purchase restorat
 ## 2. Information processed on your device
 
 - **Progress and upgrades:** Soul Ember balance, talents, supply inventory, map and difficulty unlocks, discovered weapons, recent run records, and settlement records.
-- **Saved runs:** The character, map, difficulty, weapons and passives, pet, supplies, combat state, and random state needed to continue a run.
+- **Saved runs:** The mode, character, map, difficulty, weapons, passives, relics, pet, supplies, combat state, and random state needed to continue a run.
 - **Settings and selections:** Language, music and sound levels, haptics, damage numbers, effects, frame rate, joystick preferences, and selected characters, skins, and pets.
 - **Purchase access state:** StoreKit provides products, verified transactions, revocations, and subscription status so the app can display products, determine content access, and restore eligible purchases.
 
@@ -104,7 +104,7 @@ The game offers one-time permanent packs and lifetime membership, plus monthly a
 
 Apple handles payments, Apple Account information, and related transactions. The app receives information needed to offer products and verify access. We cannot obtain your payment card number, Apple Account password, or complete payment credentials. See [App Store and Privacy](https://www.apple.com/legal/privacy/data/en/app-store/).
 
-Loading products, purchasing, restoring purchases, and updating membership status may require internet access. Restore Purchases does not synchronize gameplay progress with another device.
+Apple processes in-app purchases, which require an internet connection. The game also uses Apple services to load products, restore purchases, and update membership status. Restore Purchases does not synchronize gameplay progress with another device.
 
 ## 4. System permissions and external pages
 
